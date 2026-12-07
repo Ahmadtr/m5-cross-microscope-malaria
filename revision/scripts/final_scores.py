@@ -1,10 +1,14 @@
 """Score every model group used in the revised Tables 2-4 with the CodaMal-compatible scorer (CPU only).
 Writes results/revision/final_scores.json: {group: {n, mean, sd, values, ring, trophozoite, schizont, gametocyte, runs}}."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import glob, json, sys, statistics as st
 from pathlib import Path
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.eval.score import score_run
-R = r"D:\Ahmad Tarawneh\M5_Malaria_DG\results"; X, X2 = R + r"\revision\cross", R + r"\revision\cross2"
+R = _os.path.join(_M5_ROOT, r"results"); X, X2 = R + r"\revision\cross", R + r"\revision\cross2"
 G = {  # group: (protocol, key, [globs])
  # BBBC041 trained on the new 80/10/10 split
  "bbbc_rf_samtest": ("bbbc_r", "SAMTEST", [R + r"\revision\bbbc_r\rf_small_bbbc_r_v5aug_640_s*"]),

@@ -10,16 +10,20 @@ plus ring+trophozoite mAP. 'clean' = the configuration never saw low-cost traini
 (HCM-only, including the LCM-style augmentation lcmaug2); 'saw-LCM' runs (self-training st05, which trained on
 unlabelled LCM training images) are listed but are not valid candidates for this proxy.
 """
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, re, sys
 from collections import defaultdict
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.data.yolo_io import load_split
 from m5mal.eval.metric import evaluate
 from m5mal.eval.score import load_predictions
 
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG")
+R = Path(_M5_ROOT)
 P = Path(sys.argv[1]) if len(sys.argv) > 1 else R / "results" / "revision" / "proxy"
 OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else R / "results" / "revision" / "proxy_scores.json"
 gx = load_split(R / "data" / "yolo" / "LCM_1000x_xfer", "train")

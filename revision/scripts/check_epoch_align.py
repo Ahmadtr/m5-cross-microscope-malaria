@@ -1,9 +1,13 @@
 """Read-only check: are the per-epoch TEST scores that codamal_epochs recomputes identical to the ones YOLOv5 already
 logged during training (results.csv; for *_ep_* runs the training 'val' set IS the LCM test set)?
 If yes, the slow per-epoch test re-evaluation can be skipped and only HCM val needs scoring per epoch."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import ast, csv, re
 from pathlib import Path
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG")
+R = Path(_M5_ROOT)
 rows = [ast.literal_eval(m.group(0)) for line in (R / "logs" / "rev_train1.log").read_text(errors="ignore").splitlines()
         if (m := re.search(r"\{'epoch': .*\}", line))]
 print("per-epoch rows found in log:", len(rows))

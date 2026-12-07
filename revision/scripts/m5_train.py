@@ -1,3 +1,7 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # M5 baselines: train on HCM (labelled) at one magnification, dump raw detections on HCM test and LCM test.
 # Usage: python m5_train.py yolo11n|rf_small <mag e.g. 1000x> <imgsz> <epochs> [seed]
 import sys, os, json
@@ -5,7 +9,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-ROOT = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG'); D = ROOT / 'data'
+ROOT = Path(_M5_ROOT); D = ROOT / 'data'
 
 
 def dump(predict, mag, out):

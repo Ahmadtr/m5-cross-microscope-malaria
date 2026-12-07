@@ -9,12 +9,16 @@ For codamal_ep_s0_bs16 the val scores already computed by codamal_epochs (logged
 Selection rules reported per run: (a) epoch with best TEST fitness (CodaMal's released setup), (b) best HCM-VAL fitness
 (test-independent), (c) last epoch. Fitness = YOLOv5's best.pt rule 0.1*mAP50 + 0.9*mAP50-95.
 """
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import argparse, ast, csv, json, re, sys
 from pathlib import Path
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.paths import CODAMAL_YAML, use_codamal
 
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG")
+R = Path(_M5_ROOT)
 COLS = ["epoch", "val_P", "val_R", "val_mAP50", "val_mAP50_95", "val_fit", "test_P", "test_R", "test_mAP50", "test_mAP50_95", "test_fit", "val_source"]
 fit = lambda m50, m95: 0.1 * m50 + 0.9 * m95
 

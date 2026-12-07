@@ -1,10 +1,14 @@
 """Inspect revision runs as they finish: score every new prediction file and flag anything outside the expected range.
 python inspect_runs.py  -> table of all revision runs; '!!' marks a missing file, a crash, or a score outside its range."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import csv, json, re, sys
 from pathlib import Path
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.eval.score import score_run
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\results"); CR = R / "codamal_repro"
+R = Path(_os.path.join(_M5_ROOT, r"results")); CR = R / "codamal_repro"
 # (run folder, protocol, key, expected range of mAP50) -- ranges from the existing seeds of the same configuration, widened
 RF = [(f"rf_small_1000x_v5augxfer_640_s{s}", "m5_1000x", "LCM", (60, 72)) for s in (3, 4)] + \
      [(f"rf_small_1000x_640_s{s}", "m5_1000x", "LCM", (38, 52)) for s in (1, 2)] + \

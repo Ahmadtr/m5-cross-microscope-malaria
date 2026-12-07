@@ -1,10 +1,14 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # Build the blinded review workbook from vis_review\crops (base anaconda: openpyxl + PIL).
 from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.drawing.image import Image as XLImage
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.styles import Font, Alignment, PatternFill
-D = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG\results\vis_review'); crops = sorted((D / 'crops').glob('*.png'))
+D = Path(_os.path.join(_M5_ROOT, r'results\vis_review')); crops = sorted((D / 'crops').glob('*.png'))
 wb = Workbook(); ws = wb.active; ws.title = 'Review'
 ws['A1'] = 'M5 low-cost microscope: is the parasite VISIBLE on the CHEAP image (right)?  Left = expensive microscope (same spot), right = cheap microscope. The thin orange square marks the cell in question.'
 ws['A1'].font = Font(bold=True); ws.merge_cells('A1:E1')

@@ -1,3 +1,7 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # YOLOv8s for the revision. Usage: python m5_v8s_rev.py <m5|bbbc_r> <default|v5aug> <seed>
 #   m5     : train on M5 HCM 1000x (val = HCM val), dump HCM and LCM test detections (keys HCM, LCM)
 #   bbbc_r : train on the BBBC041 80% split (val = 10% split), dump VAL, SAMTEST (10% same-acquisition test), LCM (official test)
@@ -6,7 +10,7 @@
 import sys, json, numpy as np
 from pathlib import Path
 from ultralytics import YOLO
-ROOT = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG'); Y = ROOT / 'data' / 'yolo'
+ROOT = Path(_M5_ROOT); Y = ROOT / 'data' / 'yolo'
 V5AUG = dict(mosaic=0.5, mixup=0.5, flipud=0.5, fliplr=0.5, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, translate=0.1, scale=0.0,
              degrees=0.0, shear=0.0, perspective=0.0, copy_paste=0.0, close_mosaic=0)
 if __name__ == '__main__':

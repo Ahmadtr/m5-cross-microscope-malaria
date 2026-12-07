@@ -1,9 +1,13 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # Step 1 of unpaired self-training: teacher = baseline RF-DETR (HCM-only). Predict on LCM train images (treated as UNPAIRED, unlabelled).
 # Official LCM train labels are used ONLY here, to report pseudo-label quality (analysis), never for training or selection.
 import json, sys, subprocess, numpy as np
 from pathlib import Path
 from PIL import Image
-ROOT = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG'); Y = ROOT / 'data' / 'yolo' / 'LCM_1000x'; OUT = ROOT / 'results' / 'pseudo'; OUT.mkdir(exist_ok=True)
+ROOT = Path(_M5_ROOT); Y = ROOT / 'data' / 'yolo' / 'LCM_1000x'; OUT = ROOT / 'results' / 'pseudo'; OUT.mkdir(exist_ok=True)
 N = ['ring', 'troph', 'schiz', 'gamet']
 
 

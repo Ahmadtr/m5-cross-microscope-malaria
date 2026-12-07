@@ -1,10 +1,14 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # Visibility audit crops: 150 random LCM-test ring labels + 30 unlabelled RBC controls, each shown as HCM twin | LCM.
 # HCM twin located by registering the pair (LCM box mapped back with the inverse transform). Blinded: type/score go to key.csv only.
 import cv2, numpy as np, json, random, csv
 from pathlib import Path
 from m5_xfer import register
 from m5_rbc import find_rbc
-ROOT = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG'); Y = ROOT / 'data' / 'yolo'; OUT = ROOT / 'results' / 'vis_review'; (OUT / 'crops').mkdir(parents=True, exist_ok=True)
+ROOT = Path(_M5_ROOT); Y = ROOT / 'data' / 'yolo'; OUT = ROOT / 'results' / 'vis_review'; (OUT / 'crops').mkdir(parents=True, exist_ok=True)
 PRED = json.load(open(ROOT / 'results' / 'rf_small_1000x_lcmaug2_1280_s42' / 'preds_test.json'))['LCM']
 S = 220
 

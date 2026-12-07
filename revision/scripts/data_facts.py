@@ -6,10 +6,14 @@
 (5) LCM training images with transferred labels and the official LCM training boxes inside them (Section 4.4);
 (6) 2x2 tile overlap per test-image size at the BBBC041 -> M5 enlargement factors (Section 3.4).
 Writes results/revision/data_facts.json."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, sys, collections, xml.etree.ElementTree as ET
 from pathlib import Path
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG"); D = R / "data"
-sys.path.insert(0, str(R / "repo_test"))
+R = Path(_M5_ROOT); D = R / "data"
+sys.path.insert(0, _REPO)
 from m5mal.data.common import CLASSES, clip_box
 out = {"dropped": collections.Counter(), "inverted": collections.Counter()}
 for mic in ("HCM", "LCM"):

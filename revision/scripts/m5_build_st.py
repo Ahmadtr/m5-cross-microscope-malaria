@@ -1,8 +1,12 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # Plain self-training dataset (reference): HCM train (real labels) + LCM train images as UNPAIRED unlabelled data with teacher pseudo-labels (conf >= TH).
 # Writes data\coco\HCM_1000x_st{TAG}\{train,valid,test}. valid/test = original HCM. LCM files get prefix 'LCM_' (same names as HCM).
 import json, os, sys
 from pathlib import Path
-ROOT = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG'); D = ROOT / 'data'
+ROOT = Path(_M5_ROOT); D = ROOT / 'data'
 TH = float(sys.argv[1]) if len(sys.argv) > 1 else 0.5; TAG = sys.argv[2] if len(sys.argv) > 2 else '_st05'
 CS, CD = D / 'coco' / 'HCM_1000x', D / 'coco' / f'HCM_1000x{TAG}'; LI = D / 'yolo' / 'LCM_1000x' / 'images' / 'train'
 pre = json.load(open(ROOT / 'results' / 'pseudo' / 'rf_base_LCMtrain.json'))

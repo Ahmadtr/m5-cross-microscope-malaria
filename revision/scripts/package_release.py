@@ -2,10 +2,14 @@
 Only prediction files and small run metadata are included (no weights, no images). Paths inside the zips are relative
 to the results root, so unzipping all of them into one folder recreates the layout that revision/README.md refers to.
 Each zip carries MANIFEST.csv (run, file, bytes, sha256)."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import glob, hashlib, io, sys, zipfile
 from pathlib import Path
 
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\results"); OUT = R / "revision" / "release"
+R = Path(_os.path.join(_M5_ROOT, r"results")); OUT = R / "revision" / "release"
 FILES = ("predictions.json", "preds_test.json", "cross_dataset.json", "eval.json")
 GROUPS = {
     "m5_1000x_table2": ["rf_small_1000x_v5aug_640_s*", "rf_small_1000x_v5augxfer_640_s*", "rf_small_1000x_v5auglcm_640_s*",

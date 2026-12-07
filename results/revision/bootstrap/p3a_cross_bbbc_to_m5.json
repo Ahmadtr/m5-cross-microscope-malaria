@@ -11,18 +11,18 @@
  },
  "methods": {
   "RF-DETR": [
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\rf_s1_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\rf_s2_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\rf_s3_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\rf_s42_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\rf_s4_x1.39"
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\rf_s1_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\rf_s2_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\rf_s3_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\rf_s42_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\rf_s4_x1.39"
   ],
   "YOLOv5m": [
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\v5m_s0_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\v5m_s1_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\v5m_s2_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\v5m_s3_x1.39",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\cross2\\m5\\v5m_s4_x1.39"
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\v5m_s0_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\v5m_s1_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\v5m_s2_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\v5m_s3_x1.39",
+   "<M5_ROOT>\\results\\revision\\cross2\\m5\\v5m_s4_x1.39"
   ]
  },
  "results": {

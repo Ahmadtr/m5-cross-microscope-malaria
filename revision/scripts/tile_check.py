@@ -3,9 +3,13 @@ M5 1000x LCM test boxes that lie wholly inside at least one tile and clear (> 3 
 detection of them is never dropped by the edge rule. 'strict' uses the label coordinates as they are; 'tol_1px' allows
 a box to extend up to 1 px past the OUTER image border (7 labels do, by less than 1 px). Writes UTF-8 JSON.
 Usage: python tile_check.py out.json"""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, sys
 from PIL import Image
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.paths import yolo_dataset
 EDGE = 3
 root = yolo_dataset("LCM_1000x"); out = {}

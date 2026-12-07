@@ -2,12 +2,16 @@
 Usage: python bench_eff.py {yolov5|yolov8|rfdetr} <weights> <tag>   (run each in its own environment)
 Forward pass only (no NMS / box decoding), random input; CPU limited to 4 threads to mimic a modest PC.
 Appends one JSON line to results/revision/efficiency.jsonl."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, os, platform, subprocess, sys, time, statistics as st
 from pathlib import Path
 import torch
 
 kind, w, tag = sys.argv[1], sys.argv[2], sys.argv[3]
-OUT = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\results\revision\efficiency.jsonl")
+OUT = Path(_os.path.join(_M5_ROOT, r"results\revision\efficiency.jsonl"))
 
 
 def load():

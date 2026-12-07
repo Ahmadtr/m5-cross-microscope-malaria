@@ -1,8 +1,15 @@
 # Revision `bspc-r1`: where every number comes from
 
-This folder documents the experiments of the revised paper. `scripts/` holds the scripts exactly as they were run;
-they contain the absolute paths of the author's GPU server (`D:\Ahmad Tarawneh\M5_Malaria_DG\...`), which you need
-to replace. The `rev_*.bat` files are the Windows batch files that ran the experiments (each writes its own log), and
+This folder documents the experiments of the revised paper. `scripts/` holds the scripts as they were run, with
+machine-specific paths replaced by settings. Before running them, set these environment variables:
+
+| Variable | Meaning |
+|---|---|
+| `M5_ROOT` | project folder holding `data/`, `results/`, `logs/` and the CodaMal checkout (`codamal/CodaMal`) |
+| `M5_REPO` | this repository (batch files only; the Python scripts find it themselves) |
+| `PY_RFDETR`, `PY_YOLOV8`, `PY_CODAMAL` | the Python executable of each environment in `requirements/` |
+
+In the result files, `<M5_ROOT>` marks where that folder was. The `rev_*.bat` files are the Windows batch files that ran the experiments (each writes its own log), and
 the `gen_*.py` files generated them. Run folders named below are the folders that hold each run's detections.
 
 **Prediction files.** The detections of every run behind the tables are attached to the GitHub release `bspc-r1`

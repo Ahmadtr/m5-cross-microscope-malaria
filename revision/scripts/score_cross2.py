@@ -1,12 +1,16 @@
 """Score the revision's cross-dataset runs (results/revision/cross2) and the selection dumps (results/revision/selpreds)
 with the CodaMal-compatible scorer. Writes results/revision/cross2_scores.json with per-run scores and per-group
 means (group = run name without seed and scale)."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, re, sys, statistics as st
 from collections import defaultdict
 from pathlib import Path
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.eval.score import score_run
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\results\revision")
+R = Path(_os.path.join(_M5_ROOT, r"results\revision"))
 out, groups = {}, defaultdict(list)
 for folder, proto in (("cross2/m5", "m5_1000x"), ("cross2/bbbc_r", "bbbc_r"), ("cross2/bbbc", "bbbc"), ("selpreds", "m5_1000x")):
     for d in sorted((R / folder).iterdir()):

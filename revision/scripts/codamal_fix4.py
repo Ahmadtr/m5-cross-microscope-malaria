@@ -2,8 +2,12 @@
 M5 release has LCM training images for only 356 of the 837 HCM fields at 400x. Where the LCM pair is missing, the HCM
 image itself is used as its pair (its contrastive term then compares an image with itself). At 1000x every pair
 exists, so this changes nothing there."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 from pathlib import Path
-f = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\codamal\CodaMal\utils\dataloaders_contrastive.py")
+f = Path(_os.path.join(_M5_ROOT, r"codamal\CodaMal\utils\dataloaders_contrastive.py"))
 t = f.read_text()
 old = "        self.im_files_lcm = [x.replace('/HCM/','/LCM/').replace('\\\\HCM\\\\', '\\\\LCM\\\\').replace('HCM_', '') for x in self.im_files]\n"
 new = old + "        self.im_files_lcm = [l if os.path.exists(l) else h for h, l in zip(self.im_files, self.im_files_lcm)]  # fix 4: missing 400x pairs\n"

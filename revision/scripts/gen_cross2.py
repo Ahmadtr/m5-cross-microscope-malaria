@@ -3,11 +3,15 @@ A) BBBC041 (new 80/10/10 split) models -> M5 LCM test, scales 1.39 (main), 1.18,
 B) M5 models -> BBBC041 same-acquisition held-out test (BBBC_r samtest), scale 0.65.
 C) M5 models added in the revision -> BBBC041 official test, scales 0.65, 0.55, 0.75, 1.
 Every run is skipped if its predictions.json exists, so the file can be re-launched after an interruption."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json
 from pathlib import Path
-R = r"D:\Ahmad Tarawneh\M5_Malaria_DG"; RES = R + r"\results"; OUT = RES + r"\revision\cross2"; LOG = R + r"\logs\rev_cross2.log"
-PY = {"rf": r"D:\Ahmad Tarawneh\Amoeba_TrainingFree\envs\rfdetr\Scripts\python.exe",
-      "yolov5": R + r"\envs\codamal\Scripts\python.exe", "yolov8": r"D:\Ahmad Tarawneh\envs\amoeba\python.exe"}
+R = _M5_ROOT; RES = R + r"\results"; OUT = RES + r"\revision\cross2"; LOG = R + r"\logs\rev_cross2.log"
+PY = {"rf": _PY_RFDETR,
+      "yolov5": R + r"\envs\codamal\Scripts\python.exe", "yolov8": _PY_YOLOV8}
 sel = json.loads((Path(__file__).resolve().parents[1] / "results" / "epoch_selection.json").read_text())
 coda = [(f"codamal_s{s}", RES + rf"\codamal_repro\codamal_ep_s{s}_bs16\weights\epoch{sel[f'codamal_ep_s{s}_bs16']['val_selected'][0]}.pt") for s in range(5)]
 rfseeds = (42, 1, 2, 3, 4)
@@ -25,7 +29,7 @@ jobs = [(m, "m5", "LCM", s) for s in (1.39, 1.18, 1.6, 1) for m in bbbc_models] 
        [(m, "bbbc", "LCM", s) for s in (0.65, 0.55, 0.75, 1) for m in m5_new]
 L = ["@echo off", "set PYTHONUTF8=1", "set PYTHONIOENCODING=utf-8", "set YOLOv5_AUTOINSTALL=False",
      f"set YOLOV5_CONFIG_DIR={R}\\models\\yolov5cfg", f"set M5_DATA_ROOT={R}\\data",
-     f"set M5_CODAMAL_DIR={R}\\repo_test\\third_party\\codamal\\CodaMal", f'cd /d "{R}\\repo_test"',
+     f"set M5_CODAMAL_DIR={_REPO}\\third_party\\codamal\\CodaMal", f'cd /d "{_REPO}"',
      f'echo ===== CROSS2 start %date% %time% ({len(jobs)} runs) >> "{LOG}"']
 for i, ((kind, tag, w), tgt, key, s) in enumerate(jobs, 1):
     o = f"{OUT}\\{tgt}\\{tag}_x{s:g}"

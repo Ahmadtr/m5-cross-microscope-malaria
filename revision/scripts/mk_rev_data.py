@@ -3,14 +3,18 @@
  b) BBBC041 re-split: official training images -> 80/10/10 train/val/same-acquisition test (seed 0);
     the official test set stays as the separate-acquisition test.  yolo/BBBC_r, coco/BBBC_r, codamal/Images/BBBC_r
  c) YOLOv5 data files for the oracle (official LCM labels), 400x transfer and BBBC_r runs."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, random, shutil, sys
 from pathlib import Path
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.data.common import link, mirror_for_codamal, names_block
 from PIL import Image
 
-D = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\data"); Y = D / "yolo"; IM = D / "codamal" / "Images"
-YAML_DIRS = [Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\codamal\CodaMal\data"), Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test_data\codamal\yaml")]
+D = Path(_os.path.join(_M5_ROOT, r"data")); Y = D / "yolo"; IM = D / "codamal" / "Images"
+YAML_DIRS = [Path(_os.path.join(_M5_ROOT, r"codamal\CodaMal\data")), Path(_os.path.join(_M5_ROOT, r"repo_test_data\codamal\yaml"))]
 NAMES = ("ring", "trophozoite", "schizont", "gametocyte")
 
 # a) 400x LCM training images in CodaMal layout

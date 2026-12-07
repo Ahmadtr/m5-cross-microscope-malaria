@@ -1,7 +1,11 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # 400x layout for their loader + yamls (our project folder only)
 import os, shutil
 from pathlib import Path
-P = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG'); R = P / 'codamal' / 'CodaMal'; Y = P / 'data' / 'yolo'; D = P / 'data' / 'codamal' / 'Images'
+P = Path(_M5_ROOT); R = P / 'codamal' / 'CodaMal'; Y = P / 'data' / 'yolo'; D = P / 'data' / 'codamal' / 'Images'
 for mic, sp in [('HCM', 'train'), ('HCM', 'val'), ('LCM', 'test')]:
     o = D / mic / sp / '400x'; o.mkdir(parents=True, exist_ok=True); n = 0
     for im in (Y / f'{mic}_400x' / 'images' / sp).iterdir():

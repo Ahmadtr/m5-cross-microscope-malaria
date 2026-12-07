@@ -1,15 +1,19 @@
 """CPU preflight for the proxy selection: load 2 RF-DETR checkpoints (one padded v5aug, one plain), predict 3 proxy
 images each exactly as predict_split does, then run rev_proxy_score.py on the result (missing images expected)."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, os, subprocess, sys
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from pathlib import Path
 import numpy as np
 from PIL import Image
 import rfdetr
 from m5mal.paths import yolo_dataset
 from m5mal.train.rfdetr_run import pad_square
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG"); PF = R / "results" / "revision" / "proxy_pf"
+R = Path(_M5_ROOT); PF = R / "results" / "revision" / "proxy_pf"
 imgs = sorted((yolo_dataset("LCM_1000x_xfer") / "images" / "train").iterdir())
 print("proxy images:", len(imgs), "dataset dir:", yolo_dataset("LCM_1000x_xfer"))
 for run, sz in (("rf_small_1000x_512_s42", 512), ("rf_small_1000x_v5aug_640_s1", 640)):

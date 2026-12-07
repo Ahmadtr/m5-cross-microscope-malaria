@@ -11,18 +11,18 @@
  },
  "methods": {
   "RF-DETR+transfer": [
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s1",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s2",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s3",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s4",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s42"
+   "<M5_ROOT>\\results\\rf_small_1000x_v5augxfer_640_s1",
+   "<M5_ROOT>\\results\\rf_small_1000x_v5augxfer_640_s2",
+   "<M5_ROOT>\\results\\rf_small_1000x_v5augxfer_640_s3",
+   "<M5_ROOT>\\results\\rf_small_1000x_v5augxfer_640_s4",
+   "<M5_ROOT>\\results\\rf_small_1000x_v5augxfer_640_s42"
   ],
   "YOLOv5m+transfer": [
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\v5m_xfer_s0",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\v5m_xfer_s1",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\v5m_xfer_s2",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\v5m_xfer_s3",
-   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\v5m_xfer_s4"
+   "<M5_ROOT>\\results\\revision\\selpreds\\v5m_xfer_s0",
+   "<M5_ROOT>\\results\\revision\\selpreds\\v5m_xfer_s1",
+   "<M5_ROOT>\\results\\revision\\selpreds\\v5m_xfer_s2",
+   "<M5_ROOT>\\results\\revision\\selpreds\\v5m_xfer_s3",
+   "<M5_ROOT>\\results\\revision\\selpreds\\v5m_xfer_s4"
   ]
  },
  "results": {

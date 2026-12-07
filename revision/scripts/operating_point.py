@@ -9,16 +9,20 @@ VALIDATION data (R2.9): BBBC041 -> its validation split (the checkpoint-selectio
   C. (R3.m9) pairs of boxes of different stages on the same cell (IoU >= 0.5), at the threshold and over all outputs.
 Recall and false detections use the metric's matching (same stage, IoU >= 0.5, one-to-one).
 Writes results/revision/operating_point.json."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import glob, json, sys, statistics as st
 from pathlib import Path
 import numpy as np, torch, torchvision
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.data.yolo_io import load_split
 from m5mal.eval.score import PROTOCOLS, load_predictions
 from m5mal.paths import yolo_dataset
 from m5mal.viz.common import best_f1_threshold, detections, match
 
-R = r"D:\Ahmad Tarawneh\M5_Malaria_DG\results"
+R = _os.path.join(_M5_ROOT, r"results")
 OUT = Path(R + r"\revision\operating_point.json")
 _GT = {}
 

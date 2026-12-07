@@ -1,12 +1,16 @@
 """Score every row of the revised M5 table (Table 2) per seed with the CodaMal-compatible scorer, from saved
 prediction files, and compare mean +- SD with the values printed in the manuscript.
 Writes results/revision/m5_table2_scores.json."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import glob, json, statistics as st, sys
 from pathlib import Path
-sys.path.insert(0, r"D:\Ahmad Tarawneh\M5_Malaria_DG\repo_test")
+sys.path.insert(0, _REPO)
 from m5mal.eval.score import score_run
 
-R = r"D:\Ahmad Tarawneh\M5_Malaria_DG\results"; S = R + r"\revision\selpreds"
+R = _os.path.join(_M5_ROOT, r"results"); S = R + r"\revision\selpreds"
 G = {  # row: (protocol, glob, manuscript mean, manuscript SD)
     "1000x YOLOv5m (no LCM)": ("m5_1000x", S + r"\v5m_s?", 46.3, 4.6),
     "1000x YOLOv8s defaults": ("m5_1000x", R + r"\yolov8s_m5_default_640_s*", 36.7, 0.9),

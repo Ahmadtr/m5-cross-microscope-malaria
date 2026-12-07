@@ -1,3 +1,7 @@
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 # Build HCM_1000x_lcmaug: original HCM train + 1 "low-cost-microscope-style" copy per image (photometric only, labels unchanged).
 # Params set from measured HCM->LCM gap: blur (~40% less sharp), contrast x0.7-0.9, warm/pink white balance, R/B channel shift, mild noise.
 import cv2, numpy as np, json, os, shutil, random, sys, zlib
@@ -5,7 +9,7 @@ from pathlib import Path
 from multiprocessing import Pool
 cv2.setNumThreads(1)
 TAG = sys.argv[1] if len(sys.argv) > 1 else '_lcmaug'; SLO, SHI = (float(sys.argv[2]), float(sys.argv[3])) if len(sys.argv) > 3 else (1.5, 4.0)
-D = Path(r'D:\Ahmad Tarawneh\M5_Malaria_DG\data'); SRC, DST = D / 'yolo' / 'HCM_1000x', D / 'yolo' / f'HCM_1000x{TAG}'
+D = Path(_os.path.join(_M5_ROOT, r'data')); SRC, DST = D / 'yolo' / 'HCM_1000x', D / 'yolo' / f'HCM_1000x{TAG}'
 CS, CD = D / 'coco' / 'HCM_1000x', D / 'coco' / f'HCM_1000x{TAG}'
 
 
@@ -32,7 +36,7 @@ def link(a, b):
 
 
 if __name__ == '__main__':
-    print('free disk D: GB', round(shutil.disk_usage('D:\\').free / 1e9, 1), flush=True)
+    print('free disk D: GB', round(shutil.disk_usage(_M5_ROOT).free / 1e9, 1), flush=True)
     for sp in ('train', 'val', 'test'):
         for k in ('images', 'labels'):
             (DST / k / sp).mkdir(parents=True, exist_ok=True)

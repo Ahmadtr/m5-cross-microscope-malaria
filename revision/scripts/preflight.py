@@ -1,7 +1,11 @@
 """Pre-flight checks for the revision training queues (CPU only, no training)."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import os, sys, yaml, json, traceback
 from pathlib import Path
-S = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG"); C = S / "codamal" / "CodaMal"
+S = Path(_M5_ROOT); C = S / "codamal" / "CodaMal"
 ok = lambda m: print("OK  ", m); bad = lambda m: print("FAIL", m)
 def check_yaml(p):
     d = yaml.safe_load(open(p)); root = Path(d["path"])

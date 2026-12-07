@@ -1,9 +1,13 @@
 """Per-slide inventory of the M5 1000x splits (images and boxes per stage), to plan a slide-held-out validation set.
 Read-only. Prints a table and writes results/revision/slide_inventory.json."""
+import os as _os  # paths: set M5_ROOT (data, results, logs) and the Python of each environment
+_M5_ROOT = _os.environ.get("M5_ROOT", "."); _HERE = _os.path.dirname(_os.path.abspath(__file__))
+_REPO = _os.path.abspath(_os.path.join(_HERE, "..", ".."))
+_PY_RFDETR = _os.environ.get("PY_RFDETR", "python"); _PY_YOLOV8 = _os.environ.get("PY_YOLOV8", "python")
 import json, re
 from collections import defaultdict
 from pathlib import Path
-R = Path(r"D:\Ahmad Tarawneh\M5_Malaria_DG"); Y = R / "data" / "yolo"
+R = Path(_M5_ROOT); Y = R / "data" / "yolo"
 NAMES = ["ring", "troph", "schiz", "gamet"]
 inv = defaultdict(lambda: defaultdict(lambda: [0, 0, 0, 0, 0]))  # slide -> split -> [n_img, ring, troph, schiz, gamet]
 for ds, split in (("HCM_1000x", "train"), ("HCM_1000x", "val"), ("HCM_1000x", "test"), ("LCM_1000x_xfer", "train")):
