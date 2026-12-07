@@ -1,0 +1,110 @@
+{
+ "dropped": {
+  "LCM/train/400x": 30,
+  "LCM/train/1000x": 33,
+  "LCM/test/400x": 6,
+  "LCM/test/1000x": 1
+ },
+ "inverted": {
+  "LCM/train/400x": 5,
+  "LCM/train/1000x": 8
+ },
+ "stage_counts": {
+  "HCM_1000x/train": {
+   "images": 837,
+   "ring": 1631,
+   "trophozoite": 726,
+   "schizont": 12,
+   "gametocyte": 60,
+   "max_box_side_px": 422
+  },
+  "HCM_1000x/val": {
+   "images": 45,
+   "ring": 87,
+   "trophozoite": 36,
+   "gametocyte": 5,
+   "schizont": 2,
+   "max_box_side_px": 425
+  },
+  "HCM_1000x/test": {
+   "images": 375,
+   "ring": 727,
+   "schizont": 5,
+   "trophozoite": 326,
+   "gametocyte": 25,
+   "max_box_side_px": 456
+  },
+  "LCM_1000x/test": {
+   "images": 375,
+   "ring": 574,
+   "schizont": 5,
+   "trophozoite": 300,
+   "gametocyte": 24,
+   "max_box_side_px": 420
+  },
+  "LCM_1000x/train": {
+   "images": 837,
+   "ring": 1305,
+   "trophozoite": 666,
+   "schizont": 11,
+   "gametocyte": 57,
+   "max_box_side_px": 397
+  },
+  "HCM_400x/train": {
+   "images": 837,
+   "ring": 1631,
+   "trophozoite": 726,
+   "schizont": 12,
+   "gametocyte": 60,
+   "max_box_side_px": 175
+  },
+  "HCM_400x/val": {
+   "images": 45,
+   "ring": 87,
+   "trophozoite": 36,
+   "gametocyte": 5,
+   "schizont": 2,
+   "max_box_side_px": 171
+  },
+  "LCM_400x/test": {
+   "images": 375,
+   "ring": 578,
+   "schizont": 5,
+   "trophozoite": 298,
+   "gametocyte": 24,
+   "max_box_side_px": 151
+  },
+  "BBBC_r/train": {
+   "images": 966,
+   "schizont": 140,
+   "ring": 269,
+   "trophozoite": 1183,
+   "gametocyte": 114,
+   "max_box_side_px": 250
+  },
+  "BBBC_r/val": {
+   "images": 121,
+   "ring": 32,
+   "gametocyte": 13,
+   "trophozoite": 141,
+   "schizont": 22,
+   "max_box_side_px": 227
+  },
+  "BBBC_r/samtest": {
+   "images": 121,
+   "ring": 52,
+   "trophozoite": 149,
+   "schizont": 17,
+   "gametocyte": 17,
+   "max_box_side_px": 255
+  },
+  "BBBC/test": {
+   "images": 120,
+   "ring": 169,
+   "trophozoite": 111,
+   "schizont": 11,
+   "gametocyte": 12,
+   "max_box_side_px": 296
+  }
+ }
+}

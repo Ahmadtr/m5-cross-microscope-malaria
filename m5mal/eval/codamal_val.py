@@ -19,6 +19,7 @@ SPLITS = {
     "m5_1000x": {"LCM": "m5_1000x_ours.yaml"},
     "m5_400x": {"LCM": "m5_400x_test.yaml"},
     "bbbc": {"LCM": "bbbc_test.yaml", "VAL": "bbbc_fair.yaml"},
+    "bbbc_r": {"VAL": "bbbc_r_fair.yaml", "SAMTEST": "bbbc_r_samtest.yaml", "LCM": "bbbc_test.yaml"},
 }
 
 

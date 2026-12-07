@@ -1,0 +1,842 @@
+{
+ "bbbc_rf_samtest": {
+  "n": 5,
+  "mean": 77.3,
+  "sd": 1.6,
+  "values": [
+   77.9,
+   76.3,
+   79.6,
+   77.4,
+   75.5
+  ],
+  "ring": 88.3,
+  "trophozoite": 86.9,
+  "schizont": 77.0,
+  "gametocyte": 57.2,
+  "ring_sd": 1.1,
+  "trophozoite_sd": 1.1,
+  "runs": [
+   "rf_small_bbbc_r_v5aug_640_s1",
+   "rf_small_bbbc_r_v5aug_640_s2",
+   "rf_small_bbbc_r_v5aug_640_s3",
+   "rf_small_bbbc_r_v5aug_640_s4",
+   "rf_small_bbbc_r_v5aug_640_s42"
+  ]
+ },
+ "bbbc_rf_test": {
+  "n": 5,
+  "mean": 39.1,
+  "sd": 1.8,
+  "values": [
+   38.7,
+   38.2,
+   38.1,
+   38.3,
+   42.3
+  ],
+  "ring": 53.9,
+  "trophozoite": 71.4,
+  "schizont": 8.2,
+  "gametocyte": 23.0,
+  "ring_sd": 3.1,
+  "trophozoite_sd": 1.4,
+  "runs": [
+   "rf_small_bbbc_r_v5aug_640_s1",
+   "rf_small_bbbc_r_v5aug_640_s2",
+   "rf_small_bbbc_r_v5aug_640_s3",
+   "rf_small_bbbc_r_v5aug_640_s4",
+   "rf_small_bbbc_r_v5aug_640_s42"
+  ]
+ },
+ "bbbc_v5m_samtest": {
+  "n": 5,
+  "mean": 68.6,
+  "sd": 4.2,
+  "values": [
+   69.3,
+   69.3,
+   65.4,
+   74.9,
+   64.0
+  ],
+  "ring": 80.4,
+  "trophozoite": 85.0,
+  "schizont": 58.1,
+  "gametocyte": 50.7,
+  "ring_sd": 2.6,
+  "trophozoite_sd": 0.9,
+  "runs": [
+   "bbbcr_v5m_s0",
+   "bbbcr_v5m_s1",
+   "bbbcr_v5m_s2",
+   "bbbcr_v5m_s3",
+   "bbbcr_v5m_s4"
+  ]
+ },
+ "bbbc_v5m_test": {
+  "n": 5,
+  "mean": 32.5,
+  "sd": 3.8,
+  "values": [
+   32.7,
+   29.4,
+   38.7,
+   29.2,
+   32.4
+  ],
+  "ring": 45.7,
+  "trophozoite": 57.8,
+  "schizont": 8.6,
+  "gametocyte": 17.7,
+  "ring_sd": 5.5,
+  "trophozoite_sd": 2.5,
+  "runs": [
+   "bbbcr_v5m_s0",
+   "bbbcr_v5m_s1",
+   "bbbcr_v5m_s2",
+   "bbbcr_v5m_s3",
+   "bbbcr_v5m_s4"
+  ]
+ },
+ "bbbc_v8s_samtest": {
+  "n": 5,
+  "mean": 73.4,
+  "sd": 4.6,
+  "values": [
+   70.9,
+   73.4,
+   78.6,
+   76.8,
+   67.2
+  ],
+  "ring": 79.9,
+  "trophozoite": 84.1,
+  "schizont": 63.8,
+  "gametocyte": 65.6,
+  "ring_sd": 2.4,
+  "trophozoite_sd": 1.0,
+  "runs": [
+   "yolov8s_bbbc_r_default_640_s0",
+   "yolov8s_bbbc_r_default_640_s1",
+   "yolov8s_bbbc_r_default_640_s2",
+   "yolov8s_bbbc_r_default_640_s3",
+   "yolov8s_bbbc_r_default_640_s4"
+  ]
+ },
+ "bbbc_v8s_test": {
+  "n": 5,
+  "mean": 29.0,
+  "sd": 2.6,
+  "values": [
+   28.9,
+   32.0,
+   30.4,
+   28.5,
+   25.0
+  ],
+  "ring": 43.7,
+  "trophozoite": 37.8,
+  "schizont": 19.9,
+  "gametocyte": 14.4,
+  "ring_sd": 4.8,
+  "trophozoite_sd": 6.9,
+  "runs": [
+   "yolov8s_bbbc_r_default_640_s0",
+   "yolov8s_bbbc_r_default_640_s1",
+   "yolov8s_bbbc_r_default_640_s2",
+   "yolov8s_bbbc_r_default_640_s3",
+   "yolov8s_bbbc_r_default_640_s4"
+  ]
+ },
+ "x_rf_nolcm_samtest": {
+  "n": 5,
+  "mean": 33.7,
+  "sd": 6.0,
+  "values": [
+   31.6,
+   41.4,
+   34.1,
+   25.1,
+   36.1
+  ],
+  "ring": 48.2,
+  "trophozoite": 51.2,
+  "schizont": 26.7,
+  "gametocyte": 8.5,
+  "ring_sd": 9.0,
+  "trophozoite_sd": 3.2,
+  "runs": [
+   "rf_nolcm_s1_x0.65",
+   "rf_nolcm_s2_x0.65",
+   "rf_nolcm_s3_x0.65",
+   "rf_nolcm_s42_x0.65",
+   "rf_nolcm_s4_x0.65"
+  ]
+ },
+ "x_rf_paired_samtest": {
+  "n": 5,
+  "mean": 34.4,
+  "sd": 2.7,
+  "values": [
+   31.9,
+   34.4,
+   34.6,
+   32.5,
+   38.8
+  ],
+  "ring": 52.3,
+  "trophozoite": 50.0,
+  "schizont": 26.3,
+  "gametocyte": 9.1,
+  "ring_sd": 5.4,
+  "trophozoite_sd": 1.4,
+  "runs": [
+   "rf_paired_s1_x0.65",
+   "rf_paired_s2_x0.65",
+   "rf_paired_s3_x0.65",
+   "rf_paired_s42_x0.65",
+   "rf_paired_s4_x0.65"
+  ]
+ },
+ "x_v5m_samtest": {
+  "n": 4,
+  "mean": 25.3,
+  "sd": 4.4,
+  "values": [
+   23.1,
+   21.7,
+   24.8,
+   31.6
+  ],
+  "ring": 26.4,
+  "trophozoite": 32.6,
+  "schizont": 27.4,
+  "gametocyte": 14.8,
+  "ring_sd": 9.0,
+  "trophozoite_sd": 3.1,
+  "runs": [
+   "v5m_s1_x0.65",
+   "v5m_s2_x0.65",
+   "v5m_s3_x0.65",
+   "v5m_s4_x0.65"
+  ]
+ },
+ "x_v5m_xfer_samtest": {
+  "n": 5,
+  "mean": 25.4,
+  "sd": 2.4,
+  "values": [
+   22.3,
+   27.5,
+   27.8,
+   23.6,
+   26.0
+  ],
+  "ring": 28.7,
+  "trophozoite": 29.9,
+  "schizont": 29.2,
+  "gametocyte": 14.0,
+  "ring_sd": 4.6,
+  "trophozoite_sd": 2.8,
+  "runs": [
+   "v5m_xfer_s0_x0.65",
+   "v5m_xfer_s1_x0.65",
+   "v5m_xfer_s2_x0.65",
+   "v5m_xfer_s3_x0.65",
+   "v5m_xfer_s4_x0.65"
+  ]
+ },
+ "x_codamal_samtest": {
+  "n": 5,
+  "mean": 24.5,
+  "sd": 2.6,
+  "values": [
+   28.8,
+   21.7,
+   24.4,
+   23.3,
+   24.2
+  ],
+  "ring": 24.2,
+  "trophozoite": 26.3,
+  "schizont": 32.7,
+  "gametocyte": 14.6,
+  "ring_sd": 3.7,
+  "trophozoite_sd": 5.2,
+  "runs": [
+   "codamal_s0_x0.65",
+   "codamal_s1_x0.65",
+   "codamal_s2_x0.65",
+   "codamal_s3_x0.65",
+   "codamal_s4_x0.65"
+  ]
+ },
+ "x_rf_nolcm_test": {
+  "n": 5,
+  "mean": 43.2,
+  "sd": 1.7,
+  "values": [
+   42.2,
+   42.4,
+   45.5,
+   41.4,
+   44.6
+  ],
+  "ring": 69.4,
+  "trophozoite": 65.9,
+  "schizont": 26.6,
+  "gametocyte": 10.9,
+  "ring_sd": 2.7,
+  "trophozoite_sd": 2.5,
+  "runs": [
+   "rf_nolcm_s1_x0.65",
+   "rf_nolcm_s2_x0.65",
+   "rf_nolcm_s3_x0.65",
+   "rf_nolcm_s42_x0.65",
+   "rf_nolcm_s4_x0.65"
+  ]
+ },
+ "x_rf_paired_test": {
+  "n": 5,
+  "mean": 43.2,
+  "sd": 2.7,
+  "values": [
+   44.2,
+   43.9,
+   46.8,
+   40.3,
+   40.8
+  ],
+  "ring": 72.2,
+  "trophozoite": 67.8,
+  "schizont": 20.4,
+  "gametocyte": 12.5,
+  "ring_sd": 1.1,
+  "trophozoite_sd": 0.5,
+  "runs": [
+   "rf_paired_s3_x0.65",
+   "rf_paired_s4_x0.65",
+   "rf_paired_s1_x0.65",
+   "rf_paired_s2_x0.65",
+   "rf_paired_s42_x0.65"
+  ]
+ },
+ "x_v5m_test": {
+  "n": 4,
+  "mean": 35.1,
+  "sd": 1.8,
+  "values": [
+   34.8,
+   35.3,
+   33.1,
+   37.4
+  ],
+  "ring": 60.8,
+  "trophozoite": 60.7,
+  "schizont": 6.9,
+  "gametocyte": 12.1,
+  "ring_sd": 3.2,
+  "trophozoite_sd": 2.0,
+  "runs": [
+   "v5m_s1_x0.65",
+   "v5m_s2_x0.65",
+   "v5m_s3_x0.65",
+   "v5m_s4_x0.65"
+  ]
+ },
+ "x_v5m_xfer_test": {
+  "n": 5,
+  "mean": 35.5,
+  "sd": 3.7,
+  "values": [
+   38.6,
+   33.5,
+   33.2,
+   40.3,
+   32.0
+  ],
+  "ring": 62.7,
+  "trophozoite": 61.7,
+  "schizont": 7.6,
+  "gametocyte": 10.1,
+  "ring_sd": 3.1,
+  "trophozoite_sd": 2.9,
+  "runs": [
+   "v5m_xfer_s3_x0.65",
+   "v5m_xfer_s4_x0.65",
+   "v5m_xfer_s0_x0.65",
+   "v5m_xfer_s1_x0.65",
+   "v5m_xfer_s2_x0.65"
+  ]
+ },
+ "x_codamal_test": {
+  "n": 5,
+  "mean": 39.8,
+  "sd": 2.3,
+  "values": [
+   39.8,
+   43.3,
+   38.8,
+   36.9,
+   40.0
+  ],
+  "ring": 66.4,
+  "trophozoite": 64.4,
+  "schizont": 11.3,
+  "gametocyte": 17.1,
+  "ring_sd": 4.5,
+  "trophozoite_sd": 2.6,
+  "runs": [
+   "codamal_s0_x0.65",
+   "codamal_s1_x0.65",
+   "codamal_s2_x0.65",
+   "codamal_s3_x0.65",
+   "codamal_s4_x0.65"
+  ]
+ },
+ "x_rf_nolcm_test_x0.55": {
+  "n": 5,
+  "mean": 44.5,
+  "sd": 4.1,
+  "values": [
+   39.2,
+   48.0,
+   46.8,
+   40.9,
+   47.7
+  ],
+  "ring": 71.5,
+  "trophozoite": 66.6,
+  "schizont": 28.2,
+  "gametocyte": 11.8,
+  "ring_sd": 0.6,
+  "trophozoite_sd": 1.4,
+  "runs": [
+   "rf_nolcm_s1_x0.55",
+   "rf_nolcm_s2_x0.55",
+   "rf_nolcm_s3_x0.55",
+   "rf_nolcm_s42_x0.55",
+   "rf_nolcm_s4_x0.55"
+  ]
+ },
+ "x_v5m_test_x0.55": {
+  "n": 4,
+  "mean": 32.6,
+  "sd": 1.0,
+  "values": [
+   31.8,
+   32.7,
+   31.9,
+   34.0
+  ],
+  "ring": 55.0,
+  "trophozoite": 55.0,
+  "schizont": 11.1,
+  "gametocyte": 9.3,
+  "ring_sd": 2.3,
+  "trophozoite_sd": 4.6,
+  "runs": [
+   "v5m_s1_x0.55",
+   "v5m_s2_x0.55",
+   "v5m_s3_x0.55",
+   "v5m_s4_x0.55"
+  ]
+ },
+ "x_rf_nolcm_test_x0.75": {
+  "n": 5,
+  "mean": 40.7,
+  "sd": 3.2,
+  "values": [
+   38.1,
+   44.5,
+   42.5,
+   36.8,
+   41.8
+  ],
+  "ring": 68.5,
+  "trophozoite": 65.1,
+  "schizont": 22.2,
+  "gametocyte": 7.4,
+  "ring_sd": 2.1,
+  "trophozoite_sd": 4.6,
+  "runs": [
+   "rf_nolcm_s1_x0.75",
+   "rf_nolcm_s2_x0.75",
+   "rf_nolcm_s3_x0.75",
+   "rf_nolcm_s42_x0.75",
+   "rf_nolcm_s4_x0.75"
+  ]
+ },
+ "x_v5m_test_x0.75": {
+  "n": 4,
+  "mean": 33.2,
+  "sd": 2.0,
+  "values": [
+   32.6,
+   31.0,
+   33.2,
+   35.9
+  ],
+  "ring": 59.7,
+  "trophozoite": 58.0,
+  "schizont": 7.4,
+  "gametocyte": 7.6,
+  "ring_sd": 2.6,
+  "trophozoite_sd": 2.2,
+  "runs": [
+   "v5m_s1_x0.75",
+   "v5m_s2_x0.75",
+   "v5m_s3_x0.75",
+   "v5m_s4_x0.75"
+  ]
+ },
+ "x_rf_nolcm_test_x1": {
+  "n": 5,
+  "mean": 34.6,
+  "sd": 2.6,
+  "values": [
+   34.1,
+   32.5,
+   37.8,
+   32.0,
+   36.8
+  ],
+  "ring": 62.2,
+  "trophozoite": 51.9,
+  "schizont": 19.8,
+  "gametocyte": 4.8,
+  "ring_sd": 2.3,
+  "trophozoite_sd": 3.0,
+  "runs": [
+   "rf_nolcm_s1_x1",
+   "rf_nolcm_s2_x1",
+   "rf_nolcm_s3_x1",
+   "rf_nolcm_s42_x1",
+   "rf_nolcm_s4_x1"
+  ]
+ },
+ "x_v5m_test_x1": {
+  "n": 4,
+  "mean": 13.7,
+  "sd": 0.6,
+  "values": [
+   13.4,
+   13.0,
+   14.4,
+   14.1
+  ],
+  "ring": 35.1,
+  "trophozoite": 16.9,
+  "schizont": 1.1,
+  "gametocyte": 1.7,
+  "ring_sd": 4.0,
+  "trophozoite_sd": 3.2,
+  "runs": [
+   "v5m_s1_x1",
+   "v5m_s2_x1",
+   "v5m_s3_x1",
+   "v5m_s4_x1"
+  ]
+ },
+ "y_rf_x1.39": {
+  "n": 5,
+  "mean": 16.6,
+  "sd": 2.5,
+  "values": [
+   16.1,
+   15.0,
+   14.2,
+   20.6,
+   17.2
+  ],
+  "ring": 10.7,
+  "trophozoite": 44.4,
+  "schizont": 9.5,
+  "gametocyte": 1.9,
+  "ring_sd": 1.1,
+  "trophozoite_sd": 3.0,
+  "runs": [
+   "rf_s1_x1.39",
+   "rf_s2_x1.39",
+   "rf_s3_x1.39",
+   "rf_s42_x1.39",
+   "rf_s4_x1.39"
+  ]
+ },
+ "y_v5m_x1.39": {
+  "n": 5,
+  "mean": 7.1,
+  "sd": 2.4,
+  "values": [
+   6.8,
+   3.8,
+   6.2,
+   8.8,
+   10.0
+  ],
+  "ring": 6.3,
+  "trophozoite": 20.2,
+  "schizont": 1.3,
+  "gametocyte": 0.7,
+  "ring_sd": 0.9,
+  "trophozoite_sd": 8.1,
+  "runs": [
+   "v5m_s0_x1.39",
+   "v5m_s1_x1.39",
+   "v5m_s2_x1.39",
+   "v5m_s3_x1.39",
+   "v5m_s4_x1.39"
+  ]
+ },
+ "y_v8s_x1.39": {
+  "n": 5,
+  "mean": 5.0,
+  "sd": 2.1,
+  "values": [
+   5.7,
+   5.2,
+   7.1,
+   5.7,
+   1.5
+  ],
+  "ring": 9.8,
+  "trophozoite": 7.8,
+  "schizont": 0.0,
+  "gametocyte": 2.5,
+  "ring_sd": 6.6,
+  "trophozoite_sd": 4.6,
+  "runs": [
+   "v8s_s0_x1.39",
+   "v8s_s1_x1.39",
+   "v8s_s2_x1.39",
+   "v8s_s3_x1.39",
+   "v8s_s4_x1.39"
+  ]
+ },
+ "y_rf_x1.18": {
+  "n": 5,
+  "mean": 16.6,
+  "sd": 2.9,
+  "values": [
+   15.1,
+   15.7,
+   13.1,
+   20.2,
+   19.0
+  ],
+  "ring": 9.4,
+  "trophozoite": 43.5,
+  "schizont": 11.7,
+  "gametocyte": 1.8,
+  "ring_sd": 0.9,
+  "trophozoite_sd": 3.5,
+  "runs": [
+   "rf_s1_x1.18",
+   "rf_s2_x1.18",
+   "rf_s3_x1.18",
+   "rf_s42_x1.18",
+   "rf_s4_x1.18"
+  ]
+ },
+ "y_v5m_x1.18": {
+  "n": 5,
+  "mean": 7.7,
+  "sd": 3.2,
+  "values": [
+   7.1,
+   2.9,
+   7.1,
+   10.5,
+   10.8
+  ],
+  "ring": 4.4,
+  "trophozoite": 22.9,
+  "schizont": 1.7,
+  "gametocyte": 1.7,
+  "ring_sd": 1.1,
+  "trophozoite_sd": 11.6,
+  "runs": [
+   "v5m_s0_x1.18",
+   "v5m_s1_x1.18",
+   "v5m_s2_x1.18",
+   "v5m_s3_x1.18",
+   "v5m_s4_x1.18"
+  ]
+ },
+ "y_v8s_x1.18": {
+  "n": 5,
+  "mean": 4.6,
+  "sd": 1.6,
+  "values": [
+   4.1,
+   6.1,
+   6.0,
+   4.7,
+   2.2
+  ],
+  "ring": 7.5,
+  "trophozoite": 8.9,
+  "schizont": 0.0,
+  "gametocyte": 2.1,
+  "ring_sd": 4.6,
+  "trophozoite_sd": 4.0,
+  "runs": [
+   "v8s_s0_x1.18",
+   "v8s_s1_x1.18",
+   "v8s_s2_x1.18",
+   "v8s_s3_x1.18",
+   "v8s_s4_x1.18"
+  ]
+ },
+ "y_rf_x1.6": {
+  "n": 5,
+  "mean": 16.4,
+  "sd": 2.2,
+  "values": [
+   19.2,
+   13.8,
+   15.5,
+   18.1,
+   15.3
+  ],
+  "ring": 10.2,
+  "trophozoite": 44.2,
+  "schizont": 9.7,
+  "gametocyte": 1.4,
+  "ring_sd": 1.6,
+  "trophozoite_sd": 3.4,
+  "runs": [
+   "rf_s1_x1.6",
+   "rf_s2_x1.6",
+   "rf_s3_x1.6",
+   "rf_s42_x1.6",
+   "rf_s4_x1.6"
+  ]
+ },
+ "y_v5m_x1.6": {
+  "n": 5,
+  "mean": 4.4,
+  "sd": 1.0,
+  "values": [
+   4.2,
+   3.1,
+   3.9,
+   5.6,
+   5.0
+  ],
+  "ring": 6.5,
+  "trophozoite": 9.7,
+  "schizont": 1.1,
+  "gametocyte": 0.2,
+  "ring_sd": 0.9,
+  "trophozoite_sd": 3.4,
+  "runs": [
+   "v5m_s0_x1.6",
+   "v5m_s1_x1.6",
+   "v5m_s2_x1.6",
+   "v5m_s3_x1.6",
+   "v5m_s4_x1.6"
+  ]
+ },
+ "y_v8s_x1.6": {
+  "n": 5,
+  "mean": 5.2,
+  "sd": 2.1,
+  "values": [
+   6.3,
+   5.4,
+   7.0,
+   5.6,
+   1.6
+  ],
+  "ring": 11.1,
+  "trophozoite": 6.1,
+  "schizont": 0.0,
+  "gametocyte": 3.5,
+  "ring_sd": 6.8,
+  "trophozoite_sd": 4.1,
+  "runs": [
+   "v8s_s0_x1.6",
+   "v8s_s1_x1.6",
+   "v8s_s2_x1.6",
+   "v8s_s3_x1.6",
+   "v8s_s4_x1.6"
+  ]
+ },
+ "y_rf_x1": {
+  "n": 5,
+  "mean": 11.9,
+  "sd": 1.3,
+  "values": [
+   11.7,
+   11.1,
+   10.5,
+   13.8,
+   12.3
+  ],
+  "ring": 5.8,
+  "trophozoite": 39.1,
+  "schizont": 1.3,
+  "gametocyte": 1.3,
+  "ring_sd": 0.5,
+  "trophozoite_sd": 4.0,
+  "runs": [
+   "rf_s1_x1",
+   "rf_s2_x1",
+   "rf_s3_x1",
+   "rf_s42_x1",
+   "rf_s4_x1"
+  ]
+ },
+ "y_v5m_x1": {
+  "n": 5,
+  "mean": 5.0,
+  "sd": 2.1,
+  "values": [
+   5.2,
+   1.6,
+   4.6,
+   6.2,
+   7.2
+  ],
+  "ring": 2.3,
+  "trophozoite": 15.3,
+  "schizont": 1.0,
+  "gametocyte": 1.2,
+  "ring_sd": 0.9,
+  "trophozoite_sd": 8.6,
+  "runs": [
+   "v5m_s0_x1",
+   "v5m_s1_x1",
+   "v5m_s2_x1",
+   "v5m_s3_x1",
+   "v5m_s4_x1"
+  ]
+ },
+ "y_v8s_x1": {
+  "n": 5,
+  "mean": 3.5,
+  "sd": 1.2,
+  "values": [
+   2.9,
+   3.7,
+   4.8,
+   4.3,
+   1.7
+  ],
+  "ring": 4.2,
+  "trophozoite": 8.0,
+  "schizont": 0.0,
+  "gametocyte": 1.7,
+  "ring_sd": 3.9,
+  "trophozoite_sd": 3.9,
+  "runs": [
+   "v8s_s0_x1",
+   "v8s_s1_x1",
+   "v8s_s2_x1",
+   "v8s_s3_x1",
+   "v8s_s4_x1"
+  ]
+ }
+}

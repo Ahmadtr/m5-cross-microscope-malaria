@@ -29,6 +29,8 @@ def main():
     ap.add_argument("--test", default="m5_1000x_ours.yaml")
     a = ap.parse_args()
     use_codamal()
+    from m5mal.eval.codamal_val import _allow_contrastive_checkpoints
+    _allow_contrastive_checkpoints()  # CodaMal (contrastive) checkpoints need ProjectionHead
     from utils import val as V
 
     ckpts = sorted((a.run / "weights").glob("epoch*.pt"), key=lambda p: int(re.findall(r"\d+", p.stem)[0]))

@@ -1,0 +1,184 @@
+{
+ "rf_small_1000x_lcmaug2_1280_s42": {
+  "HCM": {
+   "mAP50": 78.8,
+   "per_class": {
+    "ring": 93.6,
+    "trophozoite": 96.4,
+    "schizont": 25.6,
+    "gametocyte": 99.5
+   },
+   "precision": 0.93,
+   "recall": 0.761,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 43.3,
+   "per_class": {
+    "ring": 42.5,
+    "trophozoite": 70.3,
+    "schizont": 0.5,
+    "gametocyte": 59.9
+   },
+   "precision": 0.816,
+   "recall": 0.381,
+   "split": "low-cost microscope, test"
+  }
+ },
+ "rf_small_1000x_st05_1280_s42": {
+  "HCM": {
+   "mAP50": 79.9,
+   "per_class": {
+    "ring": 93.3,
+    "trophozoite": 98.0,
+    "schizont": 31.5,
+    "gametocyte": 96.9
+   },
+   "precision": 0.943,
+   "recall": 0.716,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 33.1,
+   "per_class": {
+    "ring": 36.6,
+    "trophozoite": 67.4,
+    "schizont": 0.7,
+    "gametocyte": 27.9
+   },
+   "precision": 0.409,
+   "recall": 0.347,
+   "split": "low-cost microscope, test"
+  }
+ },
+ "rf_small_1000x_v5aug_640_s1": {
+  "HCM": {
+   "mAP50": 80.1,
+   "per_class": {
+    "ring": 92.9,
+    "trophozoite": 97.0,
+    "schizont": 36.8,
+    "gametocyte": 93.5
+   },
+   "precision": 0.845,
+   "recall": 0.775,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 52.3,
+   "per_class": {
+    "ring": 52.7,
+    "trophozoite": 77.7,
+    "schizont": 1.2,
+    "gametocyte": 77.7
+   },
+   "precision": 0.844,
+   "recall": 0.491,
+   "split": "low-cost microscope, test"
+  }
+ },
+ "rf_small_1000x_v5aug_640_s2": {
+  "HCM": {
+   "mAP50": 70.2,
+   "per_class": {
+    "ring": 88.8,
+    "trophozoite": 96.4,
+    "schizont": 5.6,
+    "gametocyte": 90.1
+   },
+   "precision": 0.854,
+   "recall": 0.681,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 51.5,
+   "per_class": {
+    "ring": 46.9,
+    "trophozoite": 76.7,
+    "schizont": 3.1,
+    "gametocyte": 79.3
+   },
+   "precision": 0.588,
+   "recall": 0.472,
+   "split": "low-cost microscope, test"
+  }
+ },
+ "rf_small_1000x_v5aug_640_s3": {
+  "HCM": {
+   "mAP50": 78.8,
+   "per_class": {
+    "ring": 93.0,
+    "trophozoite": 96.9,
+    "schizont": 29.7,
+    "gametocyte": 95.5
+   },
+   "precision": 0.667,
+   "recall": 0.807,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 55.8,
+   "per_class": {
+    "ring": 54.0,
+    "trophozoite": 80.2,
+    "schizont": 4.3,
+    "gametocyte": 84.8
+   },
+   "precision": 0.853,
+   "recall": 0.509,
+   "split": "low-cost microscope, test"
+  }
+ },
+ "rf_small_1000x_v5aug_640_s4": {
+  "HCM": {
+   "mAP50": 76.3,
+   "per_class": {
+    "ring": 93.3,
+    "trophozoite": 95.5,
+    "schizont": 22.4,
+    "gametocyte": 93.9
+   },
+   "precision": 0.773,
+   "recall": 0.715,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 52.0,
+   "per_class": {
+    "ring": 53.4,
+    "trophozoite": 77.0,
+    "schizont": 1.4,
+    "gametocyte": 76.2
+   },
+   "precision": 0.57,
+   "recall": 0.506,
+   "split": "low-cost microscope, test"
+  }
+ },
+ "rf_small_1000x_v5aug_640_s42": {
+  "HCM": {
+   "mAP50": 79.0,
+   "per_class": {
+    "ring": 92.5,
+    "trophozoite": 97.2,
+    "schizont": 32.6,
+    "gametocyte": 93.8
+   },
+   "precision": 0.801,
+   "recall": 0.776,
+   "split": "expensive microscope, test"
+  },
+  "LCM": {
+   "mAP50": 52.6,
+   "per_class": {
+    "ring": 53.4,
+    "trophozoite": 76.4,
+    "schizont": 2.3,
+    "gametocyte": 78.3
+   },
+   "precision": 0.613,
+   "recall": 0.462,
+   "split": "low-cost microscope, test"
+  }
+ }
+}

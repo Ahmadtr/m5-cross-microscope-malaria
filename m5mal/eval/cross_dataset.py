@@ -25,7 +25,7 @@ from PIL import Image
 from m5mal.eval.score import PROTOCOLS
 from m5mal.paths import yolo_dataset
 
-TARGETS = {"bbbc": "bbbc", "m5": "m5_1000x"}
+TARGETS = {"bbbc": "bbbc", "m5": "m5_1000x", "bbbc_r": "bbbc_r"}
 
 
 # ---------------------------------------------------------------- predictors: PIL RGB image -> (N, 6) array

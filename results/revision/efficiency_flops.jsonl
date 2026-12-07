@@ -1,0 +1,3 @@
+{"tag": "YOLOv5m", "params_M": 20.87, "no_grad": [47.9, "torch.utils.flop_counter"], "grad": [47.9, "torch.utils.flop_counter"]}
+{"tag": "YOLOv8s", "params_M": 11.13, "no_grad": [28.4, "torch.utils.flop_counter"], "grad": [28.4, "torch.utils.flop_counter"]}
+{"tag": "RF-DETR Small", "params_M": 32.02, "no_grad": [null, "unavailable (AssertionError: Expected gradient function to be set)"], "grad": [77.5, "torch.utils.flop_counter"]}

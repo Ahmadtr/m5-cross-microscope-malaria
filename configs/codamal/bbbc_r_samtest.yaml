@@ -1,0 +1,8 @@
+path: <M5_DATA_ROOT>/codamal/Images   # replace with your $M5_DATA_ROOT/codamal/Images
+train: BBBC_r/train/all
+val: BBBC_r/samtest/all
+names:
+  0: ring
+  1: trophozoite
+  2: schizont
+  3: gametocyte

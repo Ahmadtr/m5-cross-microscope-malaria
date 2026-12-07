@@ -1,0 +1,2079 @@
+{
+ "runs": {
+  "cross2/m5/rf_s1_x1/LCM": {
+   "mAP50": 11.7,
+   "per_class": {
+    "ring": 5.7,
+    "trophozoite": 39.1,
+    "schizont": 0.9,
+    "gametocyte": 1.2
+   },
+   "ring_troph": 22.4
+  },
+  "cross2/m5/rf_s1_x1.18/LCM": {
+   "mAP50": 15.1,
+   "per_class": {
+    "ring": 8.8,
+    "trophozoite": 44.6,
+    "schizont": 5.3,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 26.7
+  },
+  "cross2/m5/rf_s1_x1.39/LCM": {
+   "mAP50": 16.1,
+   "per_class": {
+    "ring": 9.8,
+    "trophozoite": 45.8,
+    "schizont": 6.9,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 27.8
+  },
+  "cross2/m5/rf_s1_x1.6/LCM": {
+   "mAP50": 19.2,
+   "per_class": {
+    "ring": 9.1,
+    "trophozoite": 46.6,
+    "schizont": 19.8,
+    "gametocyte": 1.2
+   },
+   "ring_troph": 27.9
+  },
+  "cross2/m5/rf_s2_x1/LCM": {
+   "mAP50": 11.1,
+   "per_class": {
+    "ring": 6.3,
+    "trophozoite": 36.3,
+    "schizont": 0.7,
+    "gametocyte": 1.3
+   },
+   "ring_troph": 21.3
+  },
+  "cross2/m5/rf_s2_x1.18/LCM": {
+   "mAP50": 15.7,
+   "per_class": {
+    "ring": 10.1,
+    "trophozoite": 41.0,
+    "schizont": 10.0,
+    "gametocyte": 1.7
+   },
+   "ring_troph": 25.6
+  },
+  "cross2/m5/rf_s2_x1.39/LCM": {
+   "mAP50": 15.0,
+   "per_class": {
+    "ring": 10.8,
+    "trophozoite": 42.1,
+    "schizont": 5.1,
+    "gametocyte": 2.0
+   },
+   "ring_troph": 26.5
+  },
+  "cross2/m5/rf_s2_x1.6/LCM": {
+   "mAP50": 13.8,
+   "per_class": {
+    "ring": 10.2,
+    "trophozoite": 41.0,
+    "schizont": 3.0,
+    "gametocyte": 1.1
+   },
+   "ring_troph": 25.6
+  },
+  "cross2/m5/rf_s3_x1/LCM": {
+   "mAP50": 10.5,
+   "per_class": {
+    "ring": 5.0,
+    "trophozoite": 35.1,
+    "schizont": 0.7,
+    "gametocyte": 1.2
+   },
+   "ring_troph": 20.1
+  },
+  "cross2/m5/rf_s3_x1.18/LCM": {
+   "mAP50": 13.1,
+   "per_class": {
+    "ring": 8.3,
+    "trophozoite": 39.3,
+    "schizont": 3.1,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 23.8
+  },
+  "cross2/m5/rf_s3_x1.39/LCM": {
+   "mAP50": 14.2,
+   "per_class": {
+    "ring": 9.3,
+    "trophozoite": 40.8,
+    "schizont": 5.2,
+    "gametocyte": 1.6
+   },
+   "ring_troph": 25.0
+  },
+  "cross2/m5/rf_s3_x1.6/LCM": {
+   "mAP50": 15.5,
+   "per_class": {
+    "ring": 8.4,
+    "trophozoite": 41.8,
+    "schizont": 10.1,
+    "gametocyte": 1.6
+   },
+   "ring_troph": 25.1
+  },
+  "cross2/m5/rf_s42_x1/LCM": {
+   "mAP50": 13.8,
+   "per_class": {
+    "ring": 6.1,
+    "trophozoite": 45.4,
+    "schizont": 2.0,
+    "gametocyte": 1.7
+   },
+   "ring_troph": 25.8
+  },
+  "cross2/m5/rf_s42_x1.18/LCM": {
+   "mAP50": 20.2,
+   "per_class": {
+    "ring": 10.3,
+    "trophozoite": 48.4,
+    "schizont": 20.2,
+    "gametocyte": 1.9
+   },
+   "ring_troph": 29.4
+  },
+  "cross2/m5/rf_s42_x1.39/LCM": {
+   "mAP50": 20.6,
+   "per_class": {
+    "ring": 11.9,
+    "trophozoite": 48.4,
+    "schizont": 20.1,
+    "gametocyte": 1.9
+   },
+   "ring_troph": 30.1
+  },
+  "cross2/m5/rf_s42_x1.6/LCM": {
+   "mAP50": 18.1,
+   "per_class": {
+    "ring": 12.2,
+    "trophozoite": 49.0,
+    "schizont": 10.1,
+    "gametocyte": 1.3
+   },
+   "ring_troph": 30.6
+  },
+  "cross2/m5/rf_s4_x1/LCM": {
+   "mAP50": 12.3,
+   "per_class": {
+    "ring": 6.0,
+    "trophozoite": 39.6,
+    "schizont": 2.1,
+    "gametocyte": 1.3
+   },
+   "ring_troph": 22.8
+  },
+  "cross2/m5/rf_s4_x1.18/LCM": {
+   "mAP50": 19.0,
+   "per_class": {
+    "ring": 9.6,
+    "trophozoite": 44.4,
+    "schizont": 20.0,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 27.0
+  },
+  "cross2/m5/rf_s4_x1.39/LCM": {
+   "mAP50": 17.2,
+   "per_class": {
+    "ring": 11.6,
+    "trophozoite": 44.9,
+    "schizont": 10.3,
+    "gametocyte": 2.1
+   },
+   "ring_troph": 28.2
+  },
+  "cross2/m5/rf_s4_x1.6/LCM": {
+   "mAP50": 15.3,
+   "per_class": {
+    "ring": 11.3,
+    "trophozoite": 42.7,
+    "schizont": 5.4,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 27.0
+  },
+  "cross2/m5/v5m_s0_x1/LCM": {
+   "mAP50": 5.2,
+   "per_class": {
+    "ring": 3.7,
+    "trophozoite": 14.5,
+    "schizont": 1.6,
+    "gametocyte": 1.0
+   },
+   "ring_troph": 9.1
+  },
+  "cross2/m5/v5m_s0_x1.18/LCM": {
+   "mAP50": 7.1,
+   "per_class": {
+    "ring": 5.4,
+    "trophozoite": 20.5,
+    "schizont": 1.5,
+    "gametocyte": 1.1
+   },
+   "ring_troph": 12.9
+  },
+  "cross2/m5/v5m_s0_x1.39/LCM": {
+   "mAP50": 6.8,
+   "per_class": {
+    "ring": 7.5,
+    "trophozoite": 18.0,
+    "schizont": 1.7,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 12.8
+  },
+  "cross2/m5/v5m_s0_x1.6/LCM": {
+   "mAP50": 4.2,
+   "per_class": {
+    "ring": 7.7,
+    "trophozoite": 7.3,
+    "schizont": 1.9,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 7.5
+  },
+  "cross2/m5/v5m_s1_x1/LCM": {
+   "mAP50": 1.6,
+   "per_class": {
+    "ring": 2.0,
+    "trophozoite": 2.7,
+    "schizont": 0.2,
+    "gametocyte": 1.4
+   },
+   "ring_troph": 2.4
+  },
+  "cross2/m5/v5m_s1_x1.18/LCM": {
+   "mAP50": 2.9,
+   "per_class": {
+    "ring": 3.8,
+    "trophozoite": 6.2,
+    "schizont": 0.4,
+    "gametocyte": 1.1
+   },
+   "ring_troph": 5.0
+  },
+  "cross2/m5/v5m_s1_x1.39/LCM": {
+   "mAP50": 3.8,
+   "per_class": {
+    "ring": 5.1,
+    "trophozoite": 9.5,
+    "schizont": 0.2,
+    "gametocyte": 0.5
+   },
+   "ring_troph": 7.3
+  },
+  "cross2/m5/v5m_s1_x1.6/LCM": {
+   "mAP50": 3.1,
+   "per_class": {
+    "ring": 5.4,
+    "trophozoite": 6.5,
+    "schizont": 0.0,
+    "gametocyte": 0.6
+   },
+   "ring_troph": 6.0
+  },
+  "cross2/m5/v5m_s2_x1/LCM": {
+   "mAP50": 4.6,
+   "per_class": {
+    "ring": 2.5,
+    "trophozoite": 13.8,
+    "schizont": 0.5,
+    "gametocyte": 1.7
+   },
+   "ring_troph": 8.2
+  },
+  "cross2/m5/v5m_s2_x1.18/LCM": {
+   "mAP50": 7.1,
+   "per_class": {
+    "ring": 4.9,
+    "trophozoite": 20.5,
+    "schizont": 1.0,
+    "gametocyte": 2.1
+   },
+   "ring_troph": 12.7
+  },
+  "cross2/m5/v5m_s2_x1.39/LCM": {
+   "mAP50": 6.2,
+   "per_class": {
+    "ring": 6.3,
+    "trophozoite": 17.1,
+    "schizont": 0.5,
+    "gametocyte": 0.9
+   },
+   "ring_troph": 11.7
+  },
+  "cross2/m5/v5m_s2_x1.6/LCM": {
+   "mAP50": 3.9,
+   "per_class": {
+    "ring": 7.0,
+    "trophozoite": 8.0,
+    "schizont": 0.0,
+    "gametocyte": 0.5
+   },
+   "ring_troph": 7.5
+  },
+  "cross2/m5/v5m_s3_x1/LCM": {
+   "mAP50": 6.2,
+   "per_class": {
+    "ring": 1.8,
+    "trophozoite": 19.6,
+    "schizont": 2.0,
+    "gametocyte": 1.4
+   },
+   "ring_troph": 10.7
+  },
+  "cross2/m5/v5m_s3_x1.18/LCM": {
+   "mAP50": 10.5,
+   "per_class": {
+    "ring": 5.1,
+    "trophozoite": 31.3,
+    "schizont": 3.4,
+    "gametocyte": 2.0
+   },
+   "ring_troph": 18.2
+  },
+  "cross2/m5/v5m_s3_x1.39/LCM": {
+   "mAP50": 8.8,
+   "per_class": {
+    "ring": 6.2,
+    "trophozoite": 26.0,
+    "schizont": 2.2,
+    "gametocyte": 0.5
+   },
+   "ring_troph": 16.1
+  },
+  "cross2/m5/v5m_s3_x1.6/LCM": {
+   "mAP50": 5.6,
+   "per_class": {
+    "ring": 6.5,
+    "trophozoite": 13.2,
+    "schizont": 2.7,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 9.8
+  },
+  "cross2/m5/v5m_s4_x1/LCM": {
+   "mAP50": 7.2,
+   "per_class": {
+    "ring": 1.5,
+    "trophozoite": 25.9,
+    "schizont": 0.9,
+    "gametocyte": 0.4
+   },
+   "ring_troph": 13.7
+  },
+  "cross2/m5/v5m_s4_x1.18/LCM": {
+   "mAP50": 10.8,
+   "per_class": {
+    "ring": 2.7,
+    "trophozoite": 36.1,
+    "schizont": 2.1,
+    "gametocyte": 2.2
+   },
+   "ring_troph": 19.4
+  },
+  "cross2/m5/v5m_s4_x1.39/LCM": {
+   "mAP50": 10.0,
+   "per_class": {
+    "ring": 6.2,
+    "trophozoite": 30.3,
+    "schizont": 1.7,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 18.2
+  },
+  "cross2/m5/v5m_s4_x1.6/LCM": {
+   "mAP50": 5.0,
+   "per_class": {
+    "ring": 5.9,
+    "trophozoite": 13.5,
+    "schizont": 0.8,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 9.7
+  },
+  "cross2/m5/v8s_s0_x1/LCM": {
+   "mAP50": 2.9,
+   "per_class": {
+    "ring": 6.4,
+    "trophozoite": 4.4,
+    "schizont": 0.0,
+    "gametocyte": 0.9
+   },
+   "ring_troph": 5.4
+  },
+  "cross2/m5/v8s_s0_x1.18/LCM": {
+   "mAP50": 4.1,
+   "per_class": {
+    "ring": 8.7,
+    "trophozoite": 5.9,
+    "schizont": 0.0,
+    "gametocyte": 1.7
+   },
+   "ring_troph": 7.3
+  },
+  "cross2/m5/v8s_s0_x1.39/LCM": {
+   "mAP50": 5.7,
+   "per_class": {
+    "ring": 14.0,
+    "trophozoite": 4.9,
+    "schizont": 0.0,
+    "gametocyte": 3.7
+   },
+   "ring_troph": 9.4
+  },
+  "cross2/m5/v8s_s0_x1.6/LCM": {
+   "mAP50": 6.3,
+   "per_class": {
+    "ring": 13.5,
+    "trophozoite": 3.4,
+    "schizont": 0.0,
+    "gametocyte": 8.4
+   },
+   "ring_troph": 8.4
+  },
+  "cross2/m5/v8s_s1_x1/LCM": {
+   "mAP50": 3.7,
+   "per_class": {
+    "ring": 0.0,
+    "trophozoite": 11.9,
+    "schizont": 0.0,
+    "gametocyte": 2.7
+   },
+   "ring_troph": 6.0
+  },
+  "cross2/m5/v8s_s1_x1.18/LCM": {
+   "mAP50": 6.1,
+   "per_class": {
+    "ring": 8.4,
+    "trophozoite": 13.7,
+    "schizont": 0.0,
+    "gametocyte": 2.3
+   },
+   "ring_troph": 11.1
+  },
+  "cross2/m5/v8s_s1_x1.39/LCM": {
+   "mAP50": 5.2,
+   "per_class": {
+    "ring": 6.3,
+    "trophozoite": 12.3,
+    "schizont": 0.0,
+    "gametocyte": 2.1
+   },
+   "ring_troph": 9.3
+  },
+  "cross2/m5/v8s_s1_x1.6/LCM": {
+   "mAP50": 5.4,
+   "per_class": {
+    "ring": 10.2,
+    "trophozoite": 10.3,
+    "schizont": 0.0,
+    "gametocyte": 1.3
+   },
+   "ring_troph": 10.2
+  },
+  "cross2/m5/v8s_s2_x1/LCM": {
+   "mAP50": 4.8,
+   "per_class": {
+    "ring": 8.4,
+    "trophozoite": 11.0,
+    "schizont": 0.0,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 9.7
+  },
+  "cross2/m5/v8s_s2_x1.18/LCM": {
+   "mAP50": 6.0,
+   "per_class": {
+    "ring": 12.7,
+    "trophozoite": 11.3,
+    "schizont": 0.0,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 12.0
+  },
+  "cross2/m5/v8s_s2_x1.39/LCM": {
+   "mAP50": 7.1,
+   "per_class": {
+    "ring": 16.3,
+    "trophozoite": 12.1,
+    "schizont": 0.0,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 14.2
+  },
+  "cross2/m5/v8s_s2_x1.6/LCM": {
+   "mAP50": 7.0,
+   "per_class": {
+    "ring": 18.2,
+    "trophozoite": 9.8,
+    "schizont": 0.0,
+    "gametocyte": 0.0
+   },
+   "ring_troph": 14.0
+  },
+  "cross2/m5/v8s_s3_x1/LCM": {
+   "mAP50": 4.3,
+   "per_class": {
+    "ring": 6.2,
+    "trophozoite": 9.4,
+    "schizont": 0.0,
+    "gametocyte": 1.6
+   },
+   "ring_troph": 7.8
+  },
+  "cross2/m5/v8s_s3_x1.18/LCM": {
+   "mAP50": 4.7,
+   "per_class": {
+    "ring": 7.6,
+    "trophozoite": 9.6,
+    "schizont": 0.0,
+    "gametocyte": 1.5
+   },
+   "ring_troph": 8.6
+  },
+  "cross2/m5/v8s_s3_x1.39/LCM": {
+   "mAP50": 5.7,
+   "per_class": {
+    "ring": 12.6,
+    "trophozoite": 8.1,
+    "schizont": 0.0,
+    "gametocyte": 2.2
+   },
+   "ring_troph": 10.3
+  },
+  "cross2/m5/v8s_s3_x1.6/LCM": {
+   "mAP50": 5.6,
+   "per_class": {
+    "ring": 13.7,
+    "trophozoite": 6.1,
+    "schizont": 0.0,
+    "gametocyte": 2.5
+   },
+   "ring_troph": 9.9
+  },
+  "cross2/m5/v8s_s4_x1/LCM": {
+   "mAP50": 1.7,
+   "per_class": {
+    "ring": 0.0,
+    "trophozoite": 3.5,
+    "schizont": 0.0,
+    "gametocyte": 3.4
+   },
+   "ring_troph": 1.8
+  },
+  "cross2/m5/v8s_s4_x1.18/LCM": {
+   "mAP50": 2.2,
+   "per_class": {
+    "ring": 0.0,
+    "trophozoite": 3.9,
+    "schizont": 0.0,
+    "gametocyte": 4.9
+   },
+   "ring_troph": 1.9
+  },
+  "cross2/m5/v8s_s4_x1.39/LCM": {
+   "mAP50": 1.5,
+   "per_class": {
+    "ring": 0.0,
+    "trophozoite": 1.6,
+    "schizont": 0.0,
+    "gametocyte": 4.4
+   },
+   "ring_troph": 0.8
+  },
+  "cross2/m5/v8s_s4_x1.6/LCM": {
+   "mAP50": 1.6,
+   "per_class": {
+    "ring": 0.0,
+    "trophozoite": 0.8,
+    "schizont": 0.0,
+    "gametocyte": 5.5
+   },
+   "ring_troph": 0.4
+  },
+  "cross2/bbbc_r/codamal_s0_x0.65/SAMTEST": {
+   "mAP50": 28.8,
+   "per_class": {
+    "ring": 27.5,
+    "trophozoite": 24.5,
+    "schizont": 49.9,
+    "gametocyte": 13.2
+   },
+   "ring_troph": 26.0
+  },
+  "cross2/bbbc_r/codamal_s1_x0.65/SAMTEST": {
+   "mAP50": 21.7,
+   "per_class": {
+    "ring": 19.6,
+    "trophozoite": 29.3,
+    "schizont": 21.3,
+    "gametocyte": 16.7
+   },
+   "ring_troph": 24.5
+  },
+  "cross2/bbbc_r/codamal_s2_x0.65/SAMTEST": {
+   "mAP50": 24.4,
+   "per_class": {
+    "ring": 27.4,
+    "trophozoite": 23.9,
+    "schizont": 31.7,
+    "gametocyte": 14.5
+   },
+   "ring_troph": 25.6
+  },
+  "cross2/bbbc_r/codamal_s3_x0.65/SAMTEST": {
+   "mAP50": 23.3,
+   "per_class": {
+    "ring": 25.8,
+    "trophozoite": 20.3,
+    "schizont": 29.9,
+    "gametocyte": 17.2
+   },
+   "ring_troph": 23.1
+  },
+  "cross2/bbbc_r/codamal_s4_x0.65/SAMTEST": {
+   "mAP50": 24.2,
+   "per_class": {
+    "ring": 20.9,
+    "trophozoite": 33.6,
+    "schizont": 30.8,
+    "gametocyte": 11.4
+   },
+   "ring_troph": 27.2
+  },
+  "cross2/bbbc_r/rf_nolcm_s1_x0.65/SAMTEST": {
+   "mAP50": 31.6,
+   "per_class": {
+    "ring": 47.9,
+    "trophozoite": 50.3,
+    "schizont": 21.1,
+    "gametocyte": 6.9
+   },
+   "ring_troph": 49.1
+  },
+  "cross2/bbbc_r/rf_nolcm_s2_x0.65/SAMTEST": {
+   "mAP50": 41.4,
+   "per_class": {
+    "ring": 56.9,
+    "trophozoite": 56.9,
+    "schizont": 40.8,
+    "gametocyte": 10.8
+   },
+   "ring_troph": 56.9
+  },
+  "cross2/bbbc_r/rf_nolcm_s3_x0.65/SAMTEST": {
+   "mAP50": 34.1,
+   "per_class": {
+    "ring": 48.6,
+    "trophozoite": 50.2,
+    "schizont": 25.9,
+    "gametocyte": 11.6
+   },
+   "ring_troph": 49.4
+  },
+  "cross2/bbbc_r/rf_nolcm_s42_x0.65/SAMTEST": {
+   "mAP50": 25.1,
+   "per_class": {
+    "ring": 33.6,
+    "trophozoite": 49.1,
+    "schizont": 12.1,
+    "gametocyte": 5.7
+   },
+   "ring_troph": 41.4
+  },
+  "cross2/bbbc_r/rf_nolcm_s4_x0.65/SAMTEST": {
+   "mAP50": 36.1,
+   "per_class": {
+    "ring": 54.1,
+    "trophozoite": 49.5,
+    "schizont": 33.6,
+    "gametocyte": 7.3
+   },
+   "ring_troph": 51.8
+  },
+  "cross2/bbbc_r/rf_paired_s1_x0.65/SAMTEST": {
+   "mAP50": 31.9,
+   "per_class": {
+    "ring": 51.7,
+    "trophozoite": 50.4,
+    "schizont": 17.5,
+    "gametocyte": 8.0
+   },
+   "ring_troph": 51.0
+  },
+  "cross2/bbbc_r/rf_paired_s2_x0.65/SAMTEST": {
+   "mAP50": 34.4,
+   "per_class": {
+    "ring": 54.5,
+    "trophozoite": 49.8,
+    "schizont": 24.4,
+    "gametocyte": 8.7
+   },
+   "ring_troph": 52.1
+  },
+  "cross2/bbbc_r/rf_paired_s3_x0.65/SAMTEST": {
+   "mAP50": 34.6,
+   "per_class": {
+    "ring": 48.7,
+    "trophozoite": 51.5,
+    "schizont": 27.3,
+    "gametocyte": 10.9
+   },
+   "ring_troph": 50.1
+  },
+  "cross2/bbbc_r/rf_paired_s42_x0.65/SAMTEST": {
+   "mAP50": 32.5,
+   "per_class": {
+    "ring": 46.3,
+    "trophozoite": 47.8,
+    "schizont": 29.8,
+    "gametocyte": 6.3
+   },
+   "ring_troph": 47.0
+  },
+  "cross2/bbbc_r/rf_paired_s4_x0.65/SAMTEST": {
+   "mAP50": 38.8,
+   "per_class": {
+    "ring": 60.3,
+    "trophozoite": 50.4,
+    "schizont": 32.6,
+    "gametocyte": 11.8
+   },
+   "ring_troph": 55.3
+  },
+  "cross2/bbbc_r/v5m_s1_x0.65/SAMTEST": {
+   "mAP50": 23.1,
+   "per_class": {
+    "ring": 24.2,
+    "trophozoite": 31.9,
+    "schizont": 24.1,
+    "gametocyte": 12.3
+   },
+   "ring_troph": 28.0
+  },
+  "cross2/bbbc_r/v5m_s2_x0.65/SAMTEST": {
+   "mAP50": 21.7,
+   "per_class": {
+    "ring": 19.8,
+    "trophozoite": 31.8,
+    "schizont": 23.2,
+    "gametocyte": 12.2
+   },
+   "ring_troph": 25.8
+  },
+  "cross2/bbbc_r/v5m_s3_x0.65/SAMTEST": {
+   "mAP50": 24.8,
+   "per_class": {
+    "ring": 21.9,
+    "trophozoite": 29.8,
+    "schizont": 33.1,
+    "gametocyte": 14.3
+   },
+   "ring_troph": 25.9
+  },
+  "cross2/bbbc_r/v5m_s4_x0.65/SAMTEST": {
+   "mAP50": 31.6,
+   "per_class": {
+    "ring": 39.7,
+    "trophozoite": 37.1,
+    "schizont": 29.4,
+    "gametocyte": 20.3
+   },
+   "ring_troph": 38.4
+  },
+  "cross2/bbbc_r/v5m_xfer_s0_x0.65/SAMTEST": {
+   "mAP50": 22.3,
+   "per_class": {
+    "ring": 26.4,
+    "trophozoite": 30.4,
+    "schizont": 20.1,
+    "gametocyte": 12.3
+   },
+   "ring_troph": 28.4
+  },
+  "cross2/bbbc_r/v5m_xfer_s1_x0.65/SAMTEST": {
+   "mAP50": 27.5,
+   "per_class": {
+    "ring": 27.5,
+    "trophozoite": 33.5,
+    "schizont": 35.6,
+    "gametocyte": 13.3
+   },
+   "ring_troph": 30.5
+  },
+  "cross2/bbbc_r/v5m_xfer_s2_x0.65/SAMTEST": {
+   "mAP50": 27.8,
+   "per_class": {
+    "ring": 35.7,
+    "trophozoite": 29.8,
+    "schizont": 32.0,
+    "gametocyte": 13.6
+   },
+   "ring_troph": 32.8
+  },
+  "cross2/bbbc_r/v5m_xfer_s3_x0.65/SAMTEST": {
+   "mAP50": 23.6,
+   "per_class": {
+    "ring": 23.6,
+    "trophozoite": 30.1,
+    "schizont": 19.7,
+    "gametocyte": 21.1
+   },
+   "ring_troph": 26.9
+  },
+  "cross2/bbbc_r/v5m_xfer_s4_x0.65/SAMTEST": {
+   "mAP50": 26.0,
+   "per_class": {
+    "ring": 30.2,
+    "trophozoite": 25.6,
+    "schizont": 38.6,
+    "gametocyte": 9.7
+   },
+   "ring_troph": 27.9
+  },
+  "cross2/bbbc/codamal_s0_x0.55/VAL": {
+   "mAP50": 21.7,
+   "per_class": {
+    "ring": 9.5,
+    "trophozoite": 19.8,
+    "schizont": 33.9,
+    "gametocyte": 23.5
+   },
+   "ring_troph": 14.7
+  },
+  "cross2/bbbc/codamal_s0_x0.55/LCM": {
+   "mAP50": 40.7,
+   "per_class": {
+    "ring": 70.4,
+    "trophozoite": 66.4,
+    "schizont": 11.5,
+    "gametocyte": 14.7
+   },
+   "ring_troph": 68.4
+  },
+  "cross2/bbbc/codamal_s0_x0.65/VAL": {
+   "mAP50": 23.4,
+   "per_class": {
+    "ring": 16.8,
+    "trophozoite": 24.4,
+    "schizont": 33.0,
+    "gametocyte": 19.6
+   },
+   "ring_troph": 20.6
+  },
+  "cross2/bbbc/codamal_s0_x0.65/LCM": {
+   "mAP50": 39.8,
+   "per_class": {
+    "ring": 66.7,
+    "trophozoite": 67.3,
+    "schizont": 8.1,
+    "gametocyte": 17.4
+   },
+   "ring_troph": 67.0
+  },
+  "cross2/bbbc/codamal_s0_x0.75/VAL": {
+   "mAP50": 15.9,
+   "per_class": {
+    "ring": 20.4,
+    "trophozoite": 17.6,
+    "schizont": 13.2,
+    "gametocyte": 12.3
+   },
+   "ring_troph": 19.0
+  },
+  "cross2/bbbc/codamal_s0_x0.75/LCM": {
+   "mAP50": 36.8,
+   "per_class": {
+    "ring": 60.5,
+    "trophozoite": 63.3,
+    "schizont": 5.5,
+    "gametocyte": 18.1
+   },
+   "ring_troph": 61.9
+  },
+  "cross2/bbbc/codamal_s0_x1/VAL": {
+   "mAP50": 0.8,
+   "per_class": {
+    "ring": 1.6,
+    "trophozoite": 1.5,
+    "schizont": 0.0,
+    "gametocyte": 0.2
+   },
+   "ring_troph": 1.6
+  },
+  "cross2/bbbc/codamal_s0_x1/LCM": {
+   "mAP50": 11.7,
+   "per_class": {
+    "ring": 28.9,
+    "trophozoite": 16.5,
+    "schizont": 0.3,
+    "gametocyte": 1.0
+   },
+   "ring_troph": 22.7
+  },
+  "cross2/bbbc/codamal_s1_x0.55/VAL": {
+   "mAP50": 18.7,
+   "per_class": {
+    "ring": 4.5,
+    "trophozoite": 23.2,
+    "schizont": 31.0,
+    "gametocyte": 16.1
+   },
+   "ring_troph": 13.8
+  },
+  "cross2/bbbc/codamal_s1_x0.55/LCM": {
+   "mAP50": 40.3,
+   "per_class": {
+    "ring": 70.5,
+    "trophozoite": 68.8,
+    "schizont": 4.1,
+    "gametocyte": 17.7
+   },
+   "ring_troph": 69.7
+  },
+  "cross2/bbbc/codamal_s1_x0.65/VAL": {
+   "mAP50": 20.5,
+   "per_class": {
+    "ring": 13.9,
+    "trophozoite": 29.0,
+    "schizont": 24.4,
+    "gametocyte": 14.6
+   },
+   "ring_troph": 21.4
+  },
+  "cross2/bbbc/codamal_s1_x0.65/LCM": {
+   "mAP50": 43.3,
+   "per_class": {
+    "ring": 73.7,
+    "trophozoite": 67.0,
+    "schizont": 15.7,
+    "gametocyte": 16.6
+   },
+   "ring_troph": 70.3
+  },
+  "cross2/bbbc/codamal_s1_x0.75/VAL": {
+   "mAP50": 18.3,
+   "per_class": {
+    "ring": 25.3,
+    "trophozoite": 30.7,
+    "schizont": 9.7,
+    "gametocyte": 7.3
+   },
+   "ring_troph": 28.0
+  },
+  "cross2/bbbc/codamal_s1_x0.75/LCM": {
+   "mAP50": 39.1,
+   "per_class": {
+    "ring": 70.9,
+    "trophozoite": 58.4,
+    "schizont": 18.3,
+    "gametocyte": 8.8
+   },
+   "ring_troph": 64.7
+  },
+  "cross2/bbbc/codamal_s1_x1/VAL": {
+   "mAP50": 4.6,
+   "per_class": {
+    "ring": 9.6,
+    "trophozoite": 8.0,
+    "schizont": 0.3,
+    "gametocyte": 0.6
+   },
+   "ring_troph": 8.8
+  },
+  "cross2/bbbc/codamal_s1_x1/LCM": {
+   "mAP50": 11.6,
+   "per_class": {
+    "ring": 33.7,
+    "trophozoite": 10.6,
+    "schizont": 1.1,
+    "gametocyte": 1.2
+   },
+   "ring_troph": 22.2
+  },
+  "cross2/bbbc/codamal_s2_x0.55/VAL": {
+   "mAP50": 19.0,
+   "per_class": {
+    "ring": 13.1,
+    "trophozoite": 15.9,
+    "schizont": 37.6,
+    "gametocyte": 9.3
+   },
+   "ring_troph": 14.5
+  },
+  "cross2/bbbc/codamal_s2_x0.55/LCM": {
+   "mAP50": 34.5,
+   "per_class": {
+    "ring": 57.9,
+    "trophozoite": 56.4,
+    "schizont": 5.6,
+    "gametocyte": 18.2
+   },
+   "ring_troph": 57.1
+  },
+  "cross2/bbbc/codamal_s2_x0.65/VAL": {
+   "mAP50": 18.7,
+   "per_class": {
+    "ring": 17.5,
+    "trophozoite": 22.5,
+    "schizont": 19.6,
+    "gametocyte": 15.3
+   },
+   "ring_troph": 20.0
+  },
+  "cross2/bbbc/codamal_s2_x0.65/LCM": {
+   "mAP50": 38.8,
+   "per_class": {
+    "ring": 65.7,
+    "trophozoite": 62.6,
+    "schizont": 5.5,
+    "gametocyte": 21.6
+   },
+   "ring_troph": 64.2
+  },
+  "cross2/bbbc/codamal_s2_x0.75/VAL": {
+   "mAP50": 13.8,
+   "per_class": {
+    "ring": 22.0,
+    "trophozoite": 17.4,
+    "schizont": 8.3,
+    "gametocyte": 7.5
+   },
+   "ring_troph": 19.7
+  },
+  "cross2/bbbc/codamal_s2_x0.75/LCM": {
+   "mAP50": 35.2,
+   "per_class": {
+    "ring": 62.5,
+    "trophozoite": 56.5,
+    "schizont": 6.9,
+    "gametocyte": 15.0
+   },
+   "ring_troph": 59.5
+  },
+  "cross2/bbbc/codamal_s2_x1/VAL": {
+   "mAP50": 2.5,
+   "per_class": {
+    "ring": 4.4,
+    "trophozoite": 4.0,
+    "schizont": 0.1,
+    "gametocyte": 1.5
+   },
+   "ring_troph": 4.2
+  },
+  "cross2/bbbc/codamal_s2_x1/LCM": {
+   "mAP50": 10.6,
+   "per_class": {
+    "ring": 31.0,
+    "trophozoite": 8.1,
+    "schizont": 2.3,
+    "gametocyte": 1.1
+   },
+   "ring_troph": 19.6
+  },
+  "cross2/bbbc/codamal_s3_x0.55/VAL": {
+   "mAP50": 15.6,
+   "per_class": {
+    "ring": 12.4,
+    "trophozoite": 12.7,
+    "schizont": 24.4,
+    "gametocyte": 13.0
+   },
+   "ring_troph": 12.6
+  },
+  "cross2/bbbc/codamal_s3_x0.55/LCM": {
+   "mAP50": 31.9,
+   "per_class": {
+    "ring": 54.2,
+    "trophozoite": 56.8,
+    "schizont": 5.2,
+    "gametocyte": 11.4
+   },
+   "ring_troph": 55.5
+  },
+  "cross2/bbbc/codamal_s3_x0.65/VAL": {
+   "mAP50": 16.6,
+   "per_class": {
+    "ring": 14.2,
+    "trophozoite": 18.3,
+    "schizont": 21.6,
+    "gametocyte": 12.4
+   },
+   "ring_troph": 16.2
+  },
+  "cross2/bbbc/codamal_s3_x0.65/LCM": {
+   "mAP50": 36.9,
+   "per_class": {
+    "ring": 62.5,
+    "trophozoite": 61.5,
+    "schizont": 11.0,
+    "gametocyte": 12.7
+   },
+   "ring_troph": 62.0
+  },
+  "cross2/bbbc/codamal_s3_x0.75/VAL": {
+   "mAP50": 17.2,
+   "per_class": {
+    "ring": 19.9,
+    "trophozoite": 23.6,
+    "schizont": 13.1,
+    "gametocyte": 12.3
+   },
+   "ring_troph": 21.8
+  },
+  "cross2/bbbc/codamal_s3_x0.75/LCM": {
+   "mAP50": 39.6,
+   "per_class": {
+    "ring": 64.8,
+    "trophozoite": 58.7,
+    "schizont": 18.0,
+    "gametocyte": 16.8
+   },
+   "ring_troph": 61.8
+  },
+  "cross2/bbbc/codamal_s3_x1/VAL": {
+   "mAP50": 3.8,
+   "per_class": {
+    "ring": 8.9,
+    "trophozoite": 5.4,
+    "schizont": 0.1,
+    "gametocyte": 1.0
+   },
+   "ring_troph": 7.2
+  },
+  "cross2/bbbc/codamal_s3_x1/LCM": {
+   "mAP50": 17.4,
+   "per_class": {
+    "ring": 37.4,
+    "trophozoite": 12.8,
+    "schizont": 16.5,
+    "gametocyte": 2.7
+   },
+   "ring_troph": 25.1
+  },
+  "cross2/bbbc/codamal_s4_x0.55/VAL": {
+   "mAP50": 21.5,
+   "per_class": {
+    "ring": 5.5,
+    "trophozoite": 21.9,
+    "schizont": 34.2,
+    "gametocyte": 24.5
+   },
+   "ring_troph": 13.7
+  },
+  "cross2/bbbc/codamal_s4_x0.55/LCM": {
+   "mAP50": 33.7,
+   "per_class": {
+    "ring": 56.7,
+    "trophozoite": 54.0,
+    "schizont": 10.9,
+    "gametocyte": 13.2
+   },
+   "ring_troph": 55.4
+  },
+  "cross2/bbbc/codamal_s4_x0.65/VAL": {
+   "mAP50": 19.3,
+   "per_class": {
+    "ring": 8.3,
+    "trophozoite": 28.7,
+    "schizont": 23.6,
+    "gametocyte": 16.6
+   },
+   "ring_troph": 18.5
+  },
+  "cross2/bbbc/codamal_s4_x0.65/LCM": {
+   "mAP50": 40.0,
+   "per_class": {
+    "ring": 63.2,
+    "trophozoite": 63.5,
+    "schizont": 16.0,
+    "gametocyte": 17.3
+   },
+   "ring_troph": 63.4
+  },
+  "cross2/bbbc/codamal_s4_x0.75/VAL": {
+   "mAP50": 17.6,
+   "per_class": {
+    "ring": 12.7,
+    "trophozoite": 28.6,
+    "schizont": 14.5,
+    "gametocyte": 14.7
+   },
+   "ring_troph": 20.6
+  },
+  "cross2/bbbc/codamal_s4_x0.75/LCM": {
+   "mAP50": 39.1,
+   "per_class": {
+    "ring": 66.7,
+    "trophozoite": 56.1,
+    "schizont": 14.9,
+    "gametocyte": 18.7
+   },
+   "ring_troph": 61.4
+  },
+  "cross2/bbbc/codamal_s4_x1/VAL": {
+   "mAP50": 3.0,
+   "per_class": {
+    "ring": 3.1,
+    "trophozoite": 6.5,
+    "schizont": 0.7,
+    "gametocyte": 1.6
+   },
+   "ring_troph": 4.8
+  },
+  "cross2/bbbc/codamal_s4_x1/LCM": {
+   "mAP50": 14.0,
+   "per_class": {
+    "ring": 29.7,
+    "trophozoite": 6.8,
+    "schizont": 17.0,
+    "gametocyte": 2.5
+   },
+   "ring_troph": 18.2
+  },
+  "cross2/bbbc/rf_paired_s3_x0.55/LCM": {
+   "mAP50": 45.0,
+   "per_class": {
+    "ring": 73.5,
+    "trophozoite": 66.8,
+    "schizont": 23.8,
+    "gametocyte": 16.0
+   },
+   "ring_troph": 70.2
+  },
+  "cross2/bbbc/rf_paired_s3_x0.65/LCM": {
+   "mAP50": 44.2,
+   "per_class": {
+    "ring": 72.3,
+    "trophozoite": 68.5,
+    "schizont": 25.5,
+    "gametocyte": 10.6
+   },
+   "ring_troph": 70.4
+  },
+  "cross2/bbbc/rf_paired_s3_x0.75/LCM": {
+   "mAP50": 39.7,
+   "per_class": {
+    "ring": 70.0,
+    "trophozoite": 66.2,
+    "schizont": 19.1,
+    "gametocyte": 3.5
+   },
+   "ring_troph": 68.1
+  },
+  "cross2/bbbc/rf_paired_s3_x1/LCM": {
+   "mAP50": 35.2,
+   "per_class": {
+    "ring": 61.0,
+    "trophozoite": 54.4,
+    "schizont": 24.4,
+    "gametocyte": 1.1
+   },
+   "ring_troph": 57.7
+  },
+  "cross2/bbbc/rf_paired_s4_x0.55/LCM": {
+   "mAP50": 45.0,
+   "per_class": {
+    "ring": 72.5,
+    "trophozoite": 67.1,
+    "schizont": 18.0,
+    "gametocyte": 22.5
+   },
+   "ring_troph": 69.8
+  },
+  "cross2/bbbc/rf_paired_s4_x0.65/LCM": {
+   "mAP50": 43.9,
+   "per_class": {
+    "ring": 71.1,
+    "trophozoite": 67.5,
+    "schizont": 23.5,
+    "gametocyte": 13.6
+   },
+   "ring_troph": 69.3
+  },
+  "cross2/bbbc/rf_paired_s4_x0.75/LCM": {
+   "mAP50": 40.4,
+   "per_class": {
+    "ring": 66.9,
+    "trophozoite": 67.7,
+    "schizont": 15.5,
+    "gametocyte": 11.3
+   },
+   "ring_troph": 67.3
+  },
+  "cross2/bbbc/rf_paired_s4_x1/LCM": {
+   "mAP50": 35.4,
+   "per_class": {
+    "ring": 59.8,
+    "trophozoite": 53.4,
+    "schizont": 24.2,
+    "gametocyte": 4.2
+   },
+   "ring_troph": 56.6
+  },
+  "cross2/bbbc/v5m_xfer_s3_x0.55/VAL": {
+   "mAP50": 19.8,
+   "per_class": {
+    "ring": 15.2,
+    "trophozoite": 20.4,
+    "schizont": 24.0,
+    "gametocyte": 19.4
+   },
+   "ring_troph": 17.8
+  },
+  "cross2/bbbc/v5m_xfer_s3_x0.55/LCM": {
+   "mAP50": 33.2,
+   "per_class": {
+    "ring": 58.3,
+    "trophozoite": 59.1,
+    "schizont": 6.4,
+    "gametocyte": 9.0
+   },
+   "ring_troph": 58.7
+  },
+  "cross2/bbbc/v5m_xfer_s3_x0.65/VAL": {
+   "mAP50": 19.1,
+   "per_class": {
+    "ring": 17.6,
+    "trophozoite": 26.0,
+    "schizont": 14.8,
+    "gametocyte": 18.0
+   },
+   "ring_troph": 21.8
+  },
+  "cross2/bbbc/v5m_xfer_s3_x0.65/LCM": {
+   "mAP50": 38.6,
+   "per_class": {
+    "ring": 64.0,
+    "trophozoite": 65.1,
+    "schizont": 9.9,
+    "gametocyte": 15.3
+   },
+   "ring_troph": 64.5
+  },
+  "cross2/bbbc/v5m_xfer_s3_x0.75/VAL": {
+   "mAP50": 17.8,
+   "per_class": {
+    "ring": 18.6,
+    "trophozoite": 26.5,
+    "schizont": 11.2,
+    "gametocyte": 15.0
+   },
+   "ring_troph": 22.6
+  },
+  "cross2/bbbc/v5m_xfer_s3_x0.75/LCM": {
+   "mAP50": 36.6,
+   "per_class": {
+    "ring": 63.7,
+    "trophozoite": 58.5,
+    "schizont": 13.7,
+    "gametocyte": 10.5
+   },
+   "ring_troph": 61.1
+  },
+  "cross2/bbbc/v5m_xfer_s3_x1/VAL": {
+   "mAP50": 8.5,
+   "per_class": {
+    "ring": 11.3,
+    "trophozoite": 14.9,
+    "schizont": 0.5,
+    "gametocyte": 7.3
+   },
+   "ring_troph": 13.1
+  },
+  "cross2/bbbc/v5m_xfer_s3_x1/LCM": {
+   "mAP50": 12.8,
+   "per_class": {
+    "ring": 34.7,
+    "trophozoite": 14.5,
+    "schizont": 0.3,
+    "gametocyte": 1.8
+   },
+   "ring_troph": 24.6
+  },
+  "cross2/bbbc/v5m_xfer_s4_x0.55/VAL": {
+   "mAP50": 17.2,
+   "per_class": {
+    "ring": 6.1,
+    "trophozoite": 21.4,
+    "schizont": 22.0,
+    "gametocyte": 19.1
+   },
+   "ring_troph": 13.8
+  },
+  "cross2/bbbc/v5m_xfer_s4_x0.55/LCM": {
+   "mAP50": 31.5,
+   "per_class": {
+    "ring": 59.1,
+    "trophozoite": 52.0,
+    "schizont": 10.6,
+    "gametocyte": 4.2
+   },
+   "ring_troph": 55.5
+  },
+  "cross2/bbbc/v5m_xfer_s4_x0.65/VAL": {
+   "mAP50": 21.0,
+   "per_class": {
+    "ring": 17.3,
+    "trophozoite": 26.0,
+    "schizont": 24.3,
+    "gametocyte": 16.6
+   },
+   "ring_troph": 21.6
+  },
+  "cross2/bbbc/v5m_xfer_s4_x0.65/LCM": {
+   "mAP50": 33.5,
+   "per_class": {
+    "ring": 63.0,
+    "trophozoite": 59.5,
+    "schizont": 4.1,
+    "gametocyte": 7.5
+   },
+   "ring_troph": 61.2
+  },
+  "cross2/bbbc/v5m_xfer_s4_x0.75/VAL": {
+   "mAP50": 23.5,
+   "per_class": {
+    "ring": 32.6,
+    "trophozoite": 24.0,
+    "schizont": 16.9,
+    "gametocyte": 20.7
+   },
+   "ring_troph": 28.3
+  },
+  "cross2/bbbc/v5m_xfer_s4_x0.75/LCM": {
+   "mAP50": 31.8,
+   "per_class": {
+    "ring": 61.3,
+    "trophozoite": 51.5,
+    "schizont": 6.2,
+    "gametocyte": 8.3
+   },
+   "ring_troph": 56.4
+  },
+  "cross2/bbbc/v5m_xfer_s4_x1/VAL": {
+   "mAP50": 7.1,
+   "per_class": {
+    "ring": 12.3,
+    "trophozoite": 13.4,
+    "schizont": 0.0,
+    "gametocyte": 2.5
+   },
+   "ring_troph": 12.9
+  },
+  "cross2/bbbc/v5m_xfer_s4_x1/LCM": {
+   "mAP50": 10.5,
+   "per_class": {
+    "ring": 30.4,
+    "trophozoite": 10.0,
+    "schizont": 0.5,
+    "gametocyte": 1.2
+   },
+   "ring_troph": 20.2
+  },
+  "selpreds/codamal_s0/LCM": {
+   "mAP50": 43.4,
+   "per_class": {
+    "ring": 40.2,
+    "trophozoite": 61.4,
+    "schizont": 5.3,
+    "gametocyte": 66.6
+   },
+   "ring_troph": 50.8
+  },
+  "selpreds/codamal_s1/LCM": {
+   "mAP50": 44.2,
+   "per_class": {
+    "ring": 45.3,
+    "trophozoite": 63.9,
+    "schizont": 4.8,
+    "gametocyte": 62.8
+   },
+   "ring_troph": 54.6
+  },
+  "selpreds/codamal_s2/LCM": {
+   "mAP50": 46.2,
+   "per_class": {
+    "ring": 43.8,
+    "trophozoite": 65.9,
+    "schizont": 4.4,
+    "gametocyte": 70.6
+   },
+   "ring_troph": 54.9
+  },
+  "selpreds/codamal_s3/LCM": {
+   "mAP50": 46.7,
+   "per_class": {
+    "ring": 43.7,
+    "trophozoite": 66.9,
+    "schizont": 8.2,
+    "gametocyte": 67.8
+   },
+   "ring_troph": 55.3
+  },
+  "selpreds/codamal_s4/LCM": {
+   "mAP50": 47.4,
+   "per_class": {
+    "ring": 40.5,
+    "trophozoite": 67.1,
+    "schizont": 4.7,
+    "gametocyte": 77.3
+   },
+   "ring_troph": 53.8
+  },
+  "selpreds/v5m_s0/LCM": {
+   "mAP50": 48.3,
+   "per_class": {
+    "ring": 41.2,
+    "trophozoite": 67.6,
+    "schizont": 1.5,
+    "gametocyte": 82.9
+   },
+   "ring_troph": 54.4
+  },
+  "selpreds/v5m_s1/LCM": {
+   "mAP50": 52.9,
+   "per_class": {
+    "ring": 46.7,
+    "trophozoite": 72.0,
+    "schizont": 4.3,
+    "gametocyte": 88.6
+   },
+   "ring_troph": 59.4
+  },
+  "selpreds/v5m_s2/LCM": {
+   "mAP50": 43.9,
+   "per_class": {
+    "ring": 35.0,
+    "trophozoite": 65.8,
+    "schizont": 4.1,
+    "gametocyte": 70.7
+   },
+   "ring_troph": 50.4
+  },
+  "selpreds/v5m_s3/LCM": {
+   "mAP50": 45.4,
+   "per_class": {
+    "ring": 38.7,
+    "trophozoite": 64.4,
+    "schizont": 2.1,
+    "gametocyte": 76.4
+   },
+   "ring_troph": 51.6
+  },
+  "selpreds/v5m_s4/LCM": {
+   "mAP50": 40.9,
+   "per_class": {
+    "ring": 43.2,
+    "trophozoite": 64.1,
+    "schizont": 1.5,
+    "gametocyte": 54.7
+   },
+   "ring_troph": 53.6
+  },
+  "selpreds/v5m_xfer_s0/LCM": {
+   "mAP50": 62.3,
+   "per_class": {
+    "ring": 68.0,
+    "trophozoite": 84.0,
+    "schizont": 8.6,
+    "gametocyte": 88.6
+   },
+   "ring_troph": 76.0
+  },
+  "selpreds/v5m_xfer_s1/LCM": {
+   "mAP50": 60.7,
+   "per_class": {
+    "ring": 68.2,
+    "trophozoite": 84.7,
+    "schizont": 3.1,
+    "gametocyte": 86.9
+   },
+   "ring_troph": 76.5
+  },
+  "selpreds/v5m_xfer_s2/LCM": {
+   "mAP50": 62.5,
+   "per_class": {
+    "ring": 65.9,
+    "trophozoite": 84.9,
+    "schizont": 12.1,
+    "gametocyte": 87.1
+   },
+   "ring_troph": 75.4
+  },
+  "selpreds/v5m_xfer_s3/LCM": {
+   "mAP50": 64.6,
+   "per_class": {
+    "ring": 68.5,
+    "trophozoite": 85.8,
+    "schizont": 13.7,
+    "gametocyte": 90.3
+   },
+   "ring_troph": 77.2
+  },
+  "selpreds/v5m_xfer_s4/LCM": {
+   "mAP50": 60.9,
+   "per_class": {
+    "ring": 66.1,
+    "trophozoite": 84.7,
+    "schizont": 4.9,
+    "gametocyte": 88.0
+   },
+   "ring_troph": 75.4
+  }
+ },
+ "groups": {
+  "cross2/bbbc/codamal_x0.55/LCM": {
+   "n": 5,
+   "mean": 36.2,
+   "sd": 4.0,
+   "values": [
+    40.7,
+    40.3,
+    34.5,
+    31.9,
+    33.7
+   ]
+  },
+  "cross2/bbbc/codamal_x0.55/VAL": {
+   "n": 5,
+   "mean": 19.3,
+   "sd": 2.5,
+   "values": [
+    21.7,
+    18.7,
+    19.0,
+    15.6,
+    21.5
+   ]
+  },
+  "cross2/bbbc/codamal_x0.65/LCM": {
+   "n": 5,
+   "mean": 39.8,
+   "sd": 2.3,
+   "values": [
+    39.8,
+    43.3,
+    38.8,
+    36.9,
+    40.0
+   ]
+  },
+  "cross2/bbbc/codamal_x0.65/VAL": {
+   "n": 5,
+   "mean": 19.7,
+   "sd": 2.5,
+   "values": [
+    23.4,
+    20.5,
+    18.7,
+    16.6,
+    19.3
+   ]
+  },
+  "cross2/bbbc/codamal_x0.75/LCM": {
+   "n": 5,
+   "mean": 38.0,
+   "sd": 1.9,
+   "values": [
+    36.8,
+    39.1,
+    35.2,
+    39.6,
+    39.1
+   ]
+  },
+  "cross2/bbbc/codamal_x0.75/VAL": {
+   "n": 5,
+   "mean": 16.6,
+   "sd": 1.8,
+   "values": [
+    15.9,
+    18.3,
+    13.8,
+    17.2,
+    17.6
+   ]
+  },
+  "cross2/bbbc/codamal_x1/LCM": {
+   "n": 5,
+   "mean": 13.1,
+   "sd": 2.7,
+   "values": [
+    11.7,
+    11.6,
+    10.6,
+    17.4,
+    14.0
+   ]
+  },
+  "cross2/bbbc/codamal_x1/VAL": {
+   "n": 5,
+   "mean": 2.9,
+   "sd": 1.4,
+   "values": [
+    0.8,
+    4.6,
+    2.5,
+    3.8,
+    3.0
+   ]
+  },
+  "cross2/bbbc/rf_paired_x0.55/LCM": {
+   "n": 2,
+   "mean": 45.0,
+   "sd": 0.0,
+   "values": [
+    45.0,
+    45.0
+   ]
+  },
+  "cross2/bbbc/rf_paired_x0.65/LCM": {
+   "n": 2,
+   "mean": 44.0,
+   "sd": 0.2,
+   "values": [
+    44.2,
+    43.9
+   ]
+  },
+  "cross2/bbbc/rf_paired_x0.75/LCM": {
+   "n": 2,
+   "mean": 40.0,
+   "sd": 0.5,
+   "values": [
+    39.7,
+    40.4
+   ]
+  },
+  "cross2/bbbc/rf_paired_x1/LCM": {
+   "n": 2,
+   "mean": 35.3,
+   "sd": 0.1,
+   "values": [
+    35.2,
+    35.4
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x0.55/LCM": {
+   "n": 2,
+   "mean": 32.4,
+   "sd": 1.2,
+   "values": [
+    33.2,
+    31.5
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x0.55/VAL": {
+   "n": 2,
+   "mean": 18.5,
+   "sd": 1.8,
+   "values": [
+    19.8,
+    17.2
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x0.65/LCM": {
+   "n": 2,
+   "mean": 36.0,
+   "sd": 3.6,
+   "values": [
+    38.6,
+    33.5
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x0.65/VAL": {
+   "n": 2,
+   "mean": 20.1,
+   "sd": 1.3,
+   "values": [
+    19.1,
+    21.0
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x0.75/LCM": {
+   "n": 2,
+   "mean": 34.2,
+   "sd": 3.4,
+   "values": [
+    36.6,
+    31.8
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x0.75/VAL": {
+   "n": 2,
+   "mean": 20.6,
+   "sd": 4.0,
+   "values": [
+    17.8,
+    23.5
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x1/LCM": {
+   "n": 2,
+   "mean": 11.7,
+   "sd": 1.6,
+   "values": [
+    12.8,
+    10.5
+   ]
+  },
+  "cross2/bbbc/v5m_xfer_x1/VAL": {
+   "n": 2,
+   "mean": 7.8,
+   "sd": 1.0,
+   "values": [
+    8.5,
+    7.1
+   ]
+  },
+  "cross2/bbbc_r/codamal_x0.65/SAMTEST": {
+   "n": 5,
+   "mean": 24.5,
+   "sd": 2.6,
+   "values": [
+    28.8,
+    21.7,
+    24.4,
+    23.3,
+    24.2
+   ]
+  },
+  "cross2/bbbc_r/rf_nolcm_x0.65/SAMTEST": {
+   "n": 5,
+   "mean": 33.7,
+   "sd": 6.0,
+   "values": [
+    31.6,
+    41.4,
+    34.1,
+    25.1,
+    36.1
+   ]
+  },
+  "cross2/bbbc_r/rf_paired_x0.65/SAMTEST": {
+   "n": 5,
+   "mean": 34.4,
+   "sd": 2.7,
+   "values": [
+    31.9,
+    34.4,
+    34.6,
+    32.5,
+    38.8
+   ]
+  },
+  "cross2/bbbc_r/v5m_x0.65/SAMTEST": {
+   "n": 4,
+   "mean": 25.3,
+   "sd": 4.4,
+   "values": [
+    23.1,
+    21.7,
+    24.8,
+    31.6
+   ]
+  },
+  "cross2/bbbc_r/v5m_xfer_x0.65/SAMTEST": {
+   "n": 5,
+   "mean": 25.4,
+   "sd": 2.4,
+   "values": [
+    22.3,
+    27.5,
+    27.8,
+    23.6,
+    26.0
+   ]
+  },
+  "cross2/m5/rf_x1.18/LCM": {
+   "n": 5,
+   "mean": 16.6,
+   "sd": 2.9,
+   "values": [
+    15.1,
+    15.7,
+    13.1,
+    20.2,
+    19.0
+   ]
+  },
+  "cross2/m5/rf_x1.39/LCM": {
+   "n": 5,
+   "mean": 16.6,
+   "sd": 2.5,
+   "values": [
+    16.1,
+    15.0,
+    14.2,
+    20.6,
+    17.2
+   ]
+  },
+  "cross2/m5/rf_x1.6/LCM": {
+   "n": 5,
+   "mean": 16.4,
+   "sd": 2.2,
+   "values": [
+    19.2,
+    13.8,
+    15.5,
+    18.1,
+    15.3
+   ]
+  },
+  "cross2/m5/rf_x1/LCM": {
+   "n": 5,
+   "mean": 11.9,
+   "sd": 1.3,
+   "values": [
+    11.7,
+    11.1,
+    10.5,
+    13.8,
+    12.3
+   ]
+  },
+  "cross2/m5/v5m_x1.18/LCM": {
+   "n": 5,
+   "mean": 7.7,
+   "sd": 3.2,
+   "values": [
+    7.1,
+    2.9,
+    7.1,
+    10.5,
+    10.8
+   ]
+  },
+  "cross2/m5/v5m_x1.39/LCM": {
+   "n": 5,
+   "mean": 7.1,
+   "sd": 2.4,
+   "values": [
+    6.8,
+    3.8,
+    6.2,
+    8.8,
+    10.0
+   ]
+  },
+  "cross2/m5/v5m_x1.6/LCM": {
+   "n": 5,
+   "mean": 4.4,
+   "sd": 1.0,
+   "values": [
+    4.2,
+    3.1,
+    3.9,
+    5.6,
+    5.0
+   ]
+  },
+  "cross2/m5/v5m_x1/LCM": {
+   "n": 5,
+   "mean": 5.0,
+   "sd": 2.1,
+   "values": [
+    5.2,
+    1.6,
+    4.6,
+    6.2,
+    7.2
+   ]
+  },
+  "cross2/m5/v8s_x1.18/LCM": {
+   "n": 5,
+   "mean": 4.6,
+   "sd": 1.6,
+   "values": [
+    4.1,
+    6.1,
+    6.0,
+    4.7,
+    2.2
+   ]
+  },
+  "cross2/m5/v8s_x1.39/LCM": {
+   "n": 5,
+   "mean": 5.0,
+   "sd": 2.1,
+   "values": [
+    5.7,
+    5.2,
+    7.1,
+    5.7,
+    1.5
+   ]
+  },
+  "cross2/m5/v8s_x1.6/LCM": {
+   "n": 5,
+   "mean": 5.2,
+   "sd": 2.1,
+   "values": [
+    6.3,
+    5.4,
+    7.0,
+    5.6,
+    1.6
+   ]
+  },
+  "cross2/m5/v8s_x1/LCM": {
+   "n": 5,
+   "mean": 3.5,
+   "sd": 1.2,
+   "values": [
+    2.9,
+    3.7,
+    4.8,
+    4.3,
+    1.7
+   ]
+  },
+  "selpreds/codamal/LCM": {
+   "n": 5,
+   "mean": 45.6,
+   "sd": 1.7,
+   "values": [
+    43.4,
+    44.2,
+    46.2,
+    46.7,
+    47.4
+   ]
+  },
+  "selpreds/v5m/LCM": {
+   "n": 5,
+   "mean": 46.3,
+   "sd": 4.6,
+   "values": [
+    48.3,
+    52.9,
+    43.9,
+    45.4,
+    40.9
+   ]
+  },
+  "selpreds/v5m_xfer/LCM": {
+   "n": 5,
+   "mean": 62.2,
+   "sd": 1.6,
+   "values": [
+    62.3,
+    60.7,
+    62.5,
+    64.6,
+    60.9
+   ]
+  }
+ }
+}

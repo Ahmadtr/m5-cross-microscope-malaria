@@ -77,16 +77,18 @@ def main():
     ap.add_argument("--row", action="append", required=True, help="'KEY:QUANTILE:row name'")
     ap.add_argument("--min-gt", type=int, default=5)
     ap.add_argument("--max-gt", type=int, default=12, help="skip very crowded images, which cannot be zoomed and are hard to read")
+    ap.add_argument("--exclude", default="", help="comma-separated image stems never to show (e.g. images used in another figure)")
     ap.add_argument("--out", type=Path, required=True)
     a = ap.parse_args()
 
     runs = [r.split("=", 1) for r in a.run]
     rows = [(r.split(":")[0], float(r.split(":")[1]), r.split(":", 2)[2]) for r in a.row]
     splits = {k: Split(a.protocol, k, runs) for k in dict.fromkeys(k for k, _, _ in rows)}
-    used, picks = set(), []
+    used, picks = {s for s in a.exclude.split(",") if s}, []
     for key, q, name in rows:
         k = splits[key].pick(a.ours, a.baselines.split(","), q, a.min_gt, a.max_gt, used)
         used.add(k); picks.append((key, name, k))
+    print("PICKED", ",".join(k for _, _, k in picks))
 
     cols = len(runs) + 1
     fig, axes = plt.subplots(len(picks), cols, figsize=(2.4 * cols, (2.4 / ASPECT + 0.3) * len(picks) + 0.75), squeeze=False)
@@ -101,7 +103,11 @@ def main():
             tp, ws, dup, fp, fn = draw(axes[r, c], img, s.dets[label][k], s.gt[k], s.thr[label], fs=fs)
             parts = [f"{tp} correct"] + [t for n, t in ((ws, f"{ws} wrong stage"), (fn, f"{fn} missed"),
                                                          (fp, f"{fp} false alarm"), (dup, f"{dup} extra")) if n]
-            axes[r, c].set_xlabel(", ".join(parts), fontsize=6.5)
+            text = ", ".join(parts)
+            if len(text) > 34:  # wrap long outcome lines so they do not run into the next panel
+                h = (len(parts) + 1) // 2
+                text = ", ".join(parts[:h]) + ",\n" + ", ".join(parts[h:])
+            axes[r, c].set_xlabel(text, fontsize=6.5)
         for ax in axes[r]:
             ax.set_xlim(win[0], win[2]); ax.set_ylim(win[3], win[1])
     axes[0, 0].set_title("Ground truth", fontsize=9)

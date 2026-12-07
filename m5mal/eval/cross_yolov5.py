@@ -18,7 +18,7 @@ from m5mal.data.common import names_block
 from m5mal.eval.score import PROTOCOLS
 from m5mal.paths import DATA_ROOT, use_codamal, yolo_dataset
 
-TARGETS = {"bbbc": "bbbc", "m5": "m5_1000x"}
+TARGETS = {"bbbc": "bbbc", "m5": "m5_1000x", "bbbc_r": "bbbc_r", "m5val": "m5_1000x_hcmval", "m5_400": "m5_400x"}
 EDGE = 3
 
 
@@ -26,11 +26,10 @@ def prepare(target: str, scale: float, keys) -> tuple[Path, dict]:
     """Write rescaled copies once; return the yaml dir and {key: {written_stem: (orig_name, x0, y0, tw, th, W, H)}}."""
     root = DATA_ROOT / "cross" / f"{target}_x{scale:g}"
     index_file = root / "index.json"
-    if index_file.exists():
-        return root, json.loads(index_file.read_text())
-    index = {}
+    # reuse cached splits; prepare only the requested splits that are not cached yet
+    index = json.loads(index_file.read_text()) if index_file.exists() else {}
     for key, (ds, split, _) in PROTOCOLS[TARGETS[target]].items():
-        if keys and key not in keys:
+        if (keys and key not in keys) or key in index:
             continue
         out = root / key
         out.mkdir(parents=True, exist_ok=True)
@@ -90,7 +89,7 @@ def main():
         pass
     from utils import val as V
     preds = {}
-    for key in index:
+    for key in [k for k in index if not a.keys or k in a.keys]:
         V.run(data=str(root / f"{key}.yaml"), weights=str(a.weights), batch_size=32, imgsz=640, half=True, plots=False,
               verbose=False, save_json=True, conf_thres=0.001, project=str(a.out / "val"), name=key, exist_ok=True)
         raw = json.loads((a.out / "val" / key / f"{a.weights.stem}_predictions.json").read_text())

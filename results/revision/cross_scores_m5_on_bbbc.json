@@ -1,0 +1,1874 @@
+{
+ "codamal_s0_x0.55": {
+  "VAL": {
+   "mAP50": 20.7,
+   "per_class": {
+    "ring": 7.8,
+    "trophozoite": 18.6,
+    "schizont": 31.0,
+    "gametocyte": 25.3
+   },
+   "precision": 0.243,
+   "recall": 0.424,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 35.7,
+   "per_class": {
+    "ring": 60.4,
+    "trophozoite": 55.2,
+    "schizont": 14.2,
+    "gametocyte": 12.9
+   },
+   "precision": 0.527,
+   "recall": 0.405,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s0_x0.65": {
+  "VAL": {
+   "mAP50": 21.8,
+   "per_class": {
+    "ring": 14.7,
+    "trophozoite": 26.9,
+    "schizont": 27.7,
+    "gametocyte": 18.0
+   },
+   "precision": 0.209,
+   "recall": 0.549,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 41.8,
+   "per_class": {
+    "ring": 65.9,
+    "trophozoite": 64.4,
+    "schizont": 16.7,
+    "gametocyte": 20.0
+   },
+   "precision": 0.614,
+   "recall": 0.47,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s0_x0.75": {
+  "VAL": {
+   "mAP50": 16.5,
+   "per_class": {
+    "ring": 15.2,
+    "trophozoite": 25.1,
+    "schizont": 8.6,
+    "gametocyte": 17.0
+   },
+   "precision": 0.489,
+   "recall": 0.196,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 39.1,
+   "per_class": {
+    "ring": 63.4,
+    "trophozoite": 62.9,
+    "schizont": 15.6,
+    "gametocyte": 14.5
+   },
+   "precision": 0.448,
+   "recall": 0.627,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s0_x1": {
+  "VAL": {
+   "mAP50": 2.4,
+   "per_class": {
+    "ring": 1.8,
+    "trophozoite": 6.5,
+    "schizont": 1.0,
+    "gametocyte": 0.5
+   },
+   "precision": 0.033,
+   "recall": 0.23,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 12.0,
+   "per_class": {
+    "ring": 36.8,
+    "trophozoite": 9.6,
+    "schizont": 1.5,
+    "gametocyte": 0.1
+   },
+   "precision": 0.392,
+   "recall": 0.203,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s1_x0.55": {
+  "VAL": {
+   "mAP50": 16.0,
+   "per_class": {
+    "ring": 4.9,
+    "trophozoite": 18.7,
+    "schizont": 28.5,
+    "gametocyte": 12.0
+   },
+   "precision": 0.197,
+   "recall": 0.428,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.3,
+   "per_class": {
+    "ring": 56.0,
+    "trophozoite": 65.4,
+    "schizont": 1.3,
+    "gametocyte": 6.5
+   },
+   "precision": 0.257,
+   "recall": 0.52,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s1_x0.65": {
+  "VAL": {
+   "mAP50": 16.9,
+   "per_class": {
+    "ring": 7.7,
+    "trophozoite": 23.3,
+    "schizont": 23.0,
+    "gametocyte": 13.6
+   },
+   "precision": 0.212,
+   "recall": 0.438,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 38.7,
+   "per_class": {
+    "ring": 68.7,
+    "trophozoite": 68.6,
+    "schizont": 2.1,
+    "gametocyte": 15.5
+   },
+   "precision": 0.569,
+   "recall": 0.491,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s1_x0.75": {
+  "VAL": {
+   "mAP50": 19.8,
+   "per_class": {
+    "ring": 14.2,
+    "trophozoite": 26.6,
+    "schizont": 21.0,
+    "gametocyte": 17.3
+   },
+   "precision": 0.225,
+   "recall": 0.524,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 36.3,
+   "per_class": {
+    "ring": 64.7,
+    "trophozoite": 66.6,
+    "schizont": 3.2,
+    "gametocyte": 10.8
+   },
+   "precision": 0.657,
+   "recall": 0.401,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s1_x1": {
+  "VAL": {
+   "mAP50": 3.2,
+   "per_class": {
+    "ring": 3.4,
+    "trophozoite": 7.5,
+    "schizont": 0.6,
+    "gametocyte": 1.1
+   },
+   "precision": 0.301,
+   "recall": 0.115,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 15.7,
+   "per_class": {
+    "ring": 43.3,
+    "trophozoite": 16.2,
+    "schizont": 2.0,
+    "gametocyte": 1.1
+   },
+   "precision": 0.699,
+   "recall": 0.208,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s2_x0.55": {
+  "VAL": {
+   "mAP50": 21.8,
+   "per_class": {
+    "ring": 9.7,
+    "trophozoite": 26.8,
+    "schizont": 38.3,
+    "gametocyte": 12.2
+   },
+   "precision": 0.277,
+   "recall": 0.312,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 35.6,
+   "per_class": {
+    "ring": 60.0,
+    "trophozoite": 61.6,
+    "schizont": 6.0,
+    "gametocyte": 14.7
+   },
+   "precision": 0.334,
+   "recall": 0.545,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s2_x0.65": {
+  "VAL": {
+   "mAP50": 19.9,
+   "per_class": {
+    "ring": 10.2,
+    "trophozoite": 32.3,
+    "schizont": 26.3,
+    "gametocyte": 10.8
+   },
+   "precision": 0.342,
+   "recall": 0.389,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 40.6,
+   "per_class": {
+    "ring": 68.6,
+    "trophozoite": 67.3,
+    "schizont": 7.7,
+    "gametocyte": 18.6
+   },
+   "precision": 0.35,
+   "recall": 0.659,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s2_x0.75": {
+  "VAL": {
+   "mAP50": 16.4,
+   "per_class": {
+    "ring": 10.0,
+    "trophozoite": 29.4,
+    "schizont": 14.2,
+    "gametocyte": 12.0
+   },
+   "precision": 0.226,
+   "recall": 0.379,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 38.0,
+   "per_class": {
+    "ring": 64.3,
+    "trophozoite": 61.7,
+    "schizont": 14.4,
+    "gametocyte": 11.8
+   },
+   "precision": 0.524,
+   "recall": 0.573,
+   "split": "different camera (official test set)"
+  }
+ },
+ "codamal_s2_x1": {
+  "VAL": {
+   "mAP50": 3.4,
+   "per_class": {
+    "ring": 1.1,
+    "trophozoite": 11.0,
+    "schizont": 0.4,
+    "gametocyte": 1.0
+   },
+   "precision": 0.037,
+   "recall": 0.186,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 14.1,
+   "per_class": {
+    "ring": 29.3,
+    "trophozoite": 13.3,
+    "schizont": 11.4,
+    "gametocyte": 2.3
+   },
+   "precision": 0.177,
+   "recall": 0.287,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s1_x0.55": {
+  "VAL": {
+   "mAP50": 29.2,
+   "per_class": {
+    "ring": 40.4,
+    "trophozoite": 46.4,
+    "schizont": 22.6,
+    "gametocyte": 7.3
+   },
+   "precision": 0.287,
+   "recall": 0.447,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 39.2,
+   "per_class": {
+    "ring": 70.7,
+    "trophozoite": 65.6,
+    "schizont": 15.1,
+    "gametocyte": 5.3
+   },
+   "precision": 0.338,
+   "recall": 0.515,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s1_x0.65": {
+  "VAL": {
+   "mAP50": 26.9,
+   "per_class": {
+    "ring": 37.6,
+    "trophozoite": 42.9,
+    "schizont": 22.5,
+    "gametocyte": 4.8
+   },
+   "precision": 0.324,
+   "recall": 0.394,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 42.2,
+   "per_class": {
+    "ring": 65.1,
+    "trophozoite": 61.9,
+    "schizont": 29.0,
+    "gametocyte": 12.6
+   },
+   "precision": 0.412,
+   "recall": 0.593,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s1_x0.75": {
+  "VAL": {
+   "mAP50": 28.2,
+   "per_class": {
+    "ring": 39.3,
+    "trophozoite": 44.8,
+    "schizont": 24.1,
+    "gametocyte": 4.4
+   },
+   "precision": 0.345,
+   "recall": 0.373,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 38.1,
+   "per_class": {
+    "ring": 66.1,
+    "trophozoite": 60.2,
+    "schizont": 23.6,
+    "gametocyte": 2.7
+   },
+   "precision": 0.317,
+   "recall": 0.552,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s1_x1": {
+  "VAL": {
+   "mAP50": 24.2,
+   "per_class": {
+    "ring": 32.7,
+    "trophozoite": 43.6,
+    "schizont": 17.2,
+    "gametocyte": 3.3
+   },
+   "precision": 0.323,
+   "recall": 0.379,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 34.1,
+   "per_class": {
+    "ring": 60.3,
+    "trophozoite": 51.7,
+    "schizont": 21.3,
+    "gametocyte": 3.2
+   },
+   "precision": 0.605,
+   "recall": 0.422,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s2_x0.55": {
+  "VAL": {
+   "mAP50": 31.7,
+   "per_class": {
+    "ring": 45.5,
+    "trophozoite": 45.8,
+    "schizont": 23.9,
+    "gametocyte": 11.8
+   },
+   "precision": 0.391,
+   "recall": 0.421,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 48.0,
+   "per_class": {
+    "ring": 71.3,
+    "trophozoite": 67.8,
+    "schizont": 25.8,
+    "gametocyte": 27.1
+   },
+   "precision": 0.495,
+   "recall": 0.582,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s2_x0.65": {
+  "VAL": {
+   "mAP50": 29.6,
+   "per_class": {
+    "ring": 37.1,
+    "trophozoite": 47.7,
+    "schizont": 27.6,
+    "gametocyte": 5.9
+   },
+   "precision": 0.439,
+   "recall": 0.41,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 42.4,
+   "per_class": {
+    "ring": 68.3,
+    "trophozoite": 68.0,
+    "schizont": 18.2,
+    "gametocyte": 15.1
+   },
+   "precision": 0.411,
+   "recall": 0.536,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s2_x0.75": {
+  "VAL": {
+   "mAP50": 31.8,
+   "per_class": {
+    "ring": 34.4,
+    "trophozoite": 46.8,
+    "schizont": 35.4,
+    "gametocyte": 10.7
+   },
+   "precision": 0.4,
+   "recall": 0.454,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 44.5,
+   "per_class": {
+    "ring": 69.9,
+    "trophozoite": 70.2,
+    "schizont": 17.7,
+    "gametocyte": 20.3
+   },
+   "precision": 0.384,
+   "recall": 0.63,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s2_x1": {
+  "VAL": {
+   "mAP50": 27.6,
+   "per_class": {
+    "ring": 28.4,
+    "trophozoite": 44.6,
+    "schizont": 25.1,
+    "gametocyte": 12.2
+   },
+   "precision": 0.283,
+   "recall": 0.528,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.5,
+   "per_class": {
+    "ring": 61.8,
+    "trophozoite": 49.2,
+    "schizont": 11.2,
+    "gametocyte": 8.0
+   },
+   "precision": 0.292,
+   "recall": 0.529,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s3_x0.55": {
+  "VAL": {
+   "mAP50": 25.4,
+   "per_class": {
+    "ring": 28.3,
+    "trophozoite": 45.3,
+    "schizont": 22.1,
+    "gametocyte": 5.9
+   },
+   "precision": 0.206,
+   "recall": 0.508,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 46.8,
+   "per_class": {
+    "ring": 71.4,
+    "trophozoite": 65.8,
+    "schizont": 40.2,
+    "gametocyte": 9.8
+   },
+   "precision": 0.536,
+   "recall": 0.51,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s3_x0.65": {
+  "VAL": {
+   "mAP50": 27.1,
+   "per_class": {
+    "ring": 35.0,
+    "trophozoite": 44.7,
+    "schizont": 25.7,
+    "gametocyte": 3.0
+   },
+   "precision": 0.321,
+   "recall": 0.374,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 45.5,
+   "per_class": {
+    "ring": 71.6,
+    "trophozoite": 67.0,
+    "schizont": 33.1,
+    "gametocyte": 10.5
+   },
+   "precision": 0.397,
+   "recall": 0.533,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s3_x0.75": {
+  "VAL": {
+   "mAP50": 27.2,
+   "per_class": {
+    "ring": 37.8,
+    "trophozoite": 43.1,
+    "schizont": 24.4,
+    "gametocyte": 3.6
+   },
+   "precision": 0.345,
+   "recall": 0.375,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 42.5,
+   "per_class": {
+    "ring": 70.9,
+    "trophozoite": 66.2,
+    "schizont": 27.8,
+    "gametocyte": 5.2
+   },
+   "precision": 0.328,
+   "recall": 0.613,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s3_x1": {
+  "VAL": {
+   "mAP50": 24.1,
+   "per_class": {
+    "ring": 32.9,
+    "trophozoite": 40.2,
+    "schizont": 20.4,
+    "gametocyte": 3.0
+   },
+   "precision": 0.248,
+   "recall": 0.381,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 37.8,
+   "per_class": {
+    "ring": 66.1,
+    "trophozoite": 56.2,
+    "schizont": 23.2,
+    "gametocyte": 5.6
+   },
+   "precision": 0.61,
+   "recall": 0.439,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s42_x0.55": {
+  "VAL": {
+   "mAP50": 25.1,
+   "per_class": {
+    "ring": 31.2,
+    "trophozoite": 43.6,
+    "schizont": 20.9,
+    "gametocyte": 4.6
+   },
+   "precision": 0.245,
+   "recall": 0.398,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 40.9,
+   "per_class": {
+    "ring": 72.2,
+    "trophozoite": 65.4,
+    "schizont": 18.9,
+    "gametocyte": 7.3
+   },
+   "precision": 0.382,
+   "recall": 0.509,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s42_x0.65": {
+  "VAL": {
+   "mAP50": 26.5,
+   "per_class": {
+    "ring": 34.5,
+    "trophozoite": 45.3,
+    "schizont": 22.5,
+    "gametocyte": 3.9
+   },
+   "precision": 0.329,
+   "recall": 0.384,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 41.4,
+   "per_class": {
+    "ring": 70.9,
+    "trophozoite": 65.0,
+    "schizont": 18.2,
+    "gametocyte": 11.3
+   },
+   "precision": 0.563,
+   "recall": 0.445,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s42_x0.75": {
+  "VAL": {
+   "mAP50": 27.5,
+   "per_class": {
+    "ring": 32.2,
+    "trophozoite": 44.2,
+    "schizont": 28.5,
+    "gametocyte": 5.1
+   },
+   "precision": 0.3,
+   "recall": 0.462,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 36.8,
+   "per_class": {
+    "ring": 66.7,
+    "trophozoite": 60.3,
+    "schizont": 16.5,
+    "gametocyte": 3.9
+   },
+   "precision": 0.341,
+   "recall": 0.498,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s42_x1": {
+  "VAL": {
+   "mAP50": 25.0,
+   "per_class": {
+    "ring": 24.2,
+    "trophozoite": 39.9,
+    "schizont": 31.7,
+    "gametocyte": 4.2
+   },
+   "precision": 0.25,
+   "recall": 0.435,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.0,
+   "per_class": {
+    "ring": 61.5,
+    "trophozoite": 49.0,
+    "schizont": 15.8,
+    "gametocyte": 2.0
+   },
+   "precision": 0.331,
+   "recall": 0.431,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s4_x0.55": {
+  "VAL": {
+   "mAP50": 30.1,
+   "per_class": {
+    "ring": 40.4,
+    "trophozoite": 44.7,
+    "schizont": 25.9,
+    "gametocyte": 9.6
+   },
+   "precision": 0.395,
+   "recall": 0.446,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 47.7,
+   "per_class": {
+    "ring": 72.0,
+    "trophozoite": 68.4,
+    "schizont": 40.8,
+    "gametocyte": 9.5
+   },
+   "precision": 0.518,
+   "recall": 0.555,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s4_x0.65": {
+  "VAL": {
+   "mAP50": 30.6,
+   "per_class": {
+    "ring": 40.3,
+    "trophozoite": 45.4,
+    "schizont": 28.0,
+    "gametocyte": 8.7
+   },
+   "precision": 0.29,
+   "recall": 0.574,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 44.6,
+   "per_class": {
+    "ring": 70.9,
+    "trophozoite": 67.7,
+    "schizont": 34.6,
+    "gametocyte": 5.1
+   },
+   "precision": 0.421,
+   "recall": 0.556,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s4_x0.75": {
+  "VAL": {
+   "mAP50": 28.8,
+   "per_class": {
+    "ring": 34.9,
+    "trophozoite": 42.7,
+    "schizont": 30.6,
+    "gametocyte": 7.1
+   },
+   "precision": 0.289,
+   "recall": 0.441,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 41.8,
+   "per_class": {
+    "ring": 68.9,
+    "trophozoite": 68.4,
+    "schizont": 25.4,
+    "gametocyte": 4.7
+   },
+   "precision": 0.725,
+   "recall": 0.447,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_nolcm_s4_x1": {
+  "VAL": {
+   "mAP50": 27.8,
+   "per_class": {
+    "ring": 30.5,
+    "trophozoite": 40.0,
+    "schizont": 33.4,
+    "gametocyte": 7.4
+   },
+   "precision": 0.302,
+   "recall": 0.505,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 36.8,
+   "per_class": {
+    "ring": 61.2,
+    "trophozoite": 53.3,
+    "schizont": 27.5,
+    "gametocyte": 5.3
+   },
+   "precision": 0.292,
+   "recall": 0.632,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s1_x0.55": {
+  "VAL": {
+   "mAP50": 29.1,
+   "per_class": {
+    "ring": 40.3,
+    "trophozoite": 45.4,
+    "schizont": 18.3,
+    "gametocyte": 12.3
+   },
+   "precision": 0.725,
+   "recall": 0.301,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 43.8,
+   "per_class": {
+    "ring": 73.1,
+    "trophozoite": 64.9,
+    "schizont": 13.9,
+    "gametocyte": 23.2
+   },
+   "precision": 0.705,
+   "recall": 0.495,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s1_x0.65": {
+  "VAL": {
+   "mAP50": 29.2,
+   "per_class": {
+    "ring": 39.0,
+    "trophozoite": 46.4,
+    "schizont": 27.3,
+    "gametocyte": 4.0
+   },
+   "precision": 0.446,
+   "recall": 0.384,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 46.8,
+   "per_class": {
+    "ring": 73.7,
+    "trophozoite": 67.2,
+    "schizont": 25.4,
+    "gametocyte": 21.0
+   },
+   "precision": 0.477,
+   "recall": 0.525,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s1_x0.75": {
+  "VAL": {
+   "mAP50": 29.7,
+   "per_class": {
+    "ring": 34.0,
+    "trophozoite": 45.6,
+    "schizont": 34.2,
+    "gametocyte": 5.1
+   },
+   "precision": 0.283,
+   "recall": 0.47,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 38.1,
+   "per_class": {
+    "ring": 69.7,
+    "trophozoite": 66.5,
+    "schizont": 11.4,
+    "gametocyte": 4.7
+   },
+   "precision": 0.81,
+   "recall": 0.433,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s1_x1": {
+  "VAL": {
+   "mAP50": 25.8,
+   "per_class": {
+    "ring": 28.4,
+    "trophozoite": 41.9,
+    "schizont": 28.5,
+    "gametocyte": 4.5
+   },
+   "precision": 0.303,
+   "recall": 0.371,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 33.4,
+   "per_class": {
+    "ring": 60.8,
+    "trophozoite": 51.4,
+    "schizont": 18.2,
+    "gametocyte": 3.1
+   },
+   "precision": 0.508,
+   "recall": 0.407,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s2_x0.55": {
+  "VAL": {
+   "mAP50": 27.9,
+   "per_class": {
+    "ring": 39.5,
+    "trophozoite": 44.1,
+    "schizont": 23.7,
+    "gametocyte": 4.2
+   },
+   "precision": 0.442,
+   "recall": 0.36,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 45.3,
+   "per_class": {
+    "ring": 74.6,
+    "trophozoite": 64.9,
+    "schizont": 17.4,
+    "gametocyte": 24.3
+   },
+   "precision": 0.518,
+   "recall": 0.511,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s2_x0.65": {
+  "VAL": {
+   "mAP50": 27.9,
+   "per_class": {
+    "ring": 36.1,
+    "trophozoite": 43.5,
+    "schizont": 29.0,
+    "gametocyte": 2.9
+   },
+   "precision": 0.381,
+   "recall": 0.363,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 40.3,
+   "per_class": {
+    "ring": 71.2,
+    "trophozoite": 67.7,
+    "schizont": 13.7,
+    "gametocyte": 8.6
+   },
+   "precision": 0.397,
+   "recall": 0.499,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s2_x0.75": {
+  "VAL": {
+   "mAP50": 28.1,
+   "per_class": {
+    "ring": 33.4,
+    "trophozoite": 43.9,
+    "schizont": 31.4,
+    "gametocyte": 3.9
+   },
+   "precision": 0.368,
+   "recall": 0.392,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 37.7,
+   "per_class": {
+    "ring": 69.1,
+    "trophozoite": 65.4,
+    "schizont": 12.6,
+    "gametocyte": 3.7
+   },
+   "precision": 0.804,
+   "recall": 0.452,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s2_x1": {
+  "VAL": {
+   "mAP50": 24.2,
+   "per_class": {
+    "ring": 30.7,
+    "trophozoite": 40.8,
+    "schizont": 22.9,
+    "gametocyte": 2.4
+   },
+   "precision": 0.279,
+   "recall": 0.393,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 29.5,
+   "per_class": {
+    "ring": 58.4,
+    "trophozoite": 52.5,
+    "schizont": 5.4,
+    "gametocyte": 1.8
+   },
+   "precision": 0.515,
+   "recall": 0.426,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s42_x0.55": {
+  "VAL": {
+   "mAP50": 27.8,
+   "per_class": {
+    "ring": 34.0,
+    "trophozoite": 43.2,
+    "schizont": 26.0,
+    "gametocyte": 8.0
+   },
+   "precision": 0.344,
+   "recall": 0.441,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 44.7,
+   "per_class": {
+    "ring": 73.2,
+    "trophozoite": 67.5,
+    "schizont": 17.5,
+    "gametocyte": 20.6
+   },
+   "precision": 0.501,
+   "recall": 0.525,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s42_x0.65": {
+  "VAL": {
+   "mAP50": 26.7,
+   "per_class": {
+    "ring": 34.5,
+    "trophozoite": 42.2,
+    "schizont": 25.3,
+    "gametocyte": 4.7
+   },
+   "precision": 0.277,
+   "recall": 0.486,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 40.8,
+   "per_class": {
+    "ring": 72.5,
+    "trophozoite": 68.2,
+    "schizont": 13.8,
+    "gametocyte": 8.8
+   },
+   "precision": 0.623,
+   "recall": 0.518,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s42_x0.75": {
+  "VAL": {
+   "mAP50": 26.8,
+   "per_class": {
+    "ring": 32.0,
+    "trophozoite": 42.2,
+    "schizont": 26.7,
+    "gametocyte": 6.4
+   },
+   "precision": 0.292,
+   "recall": 0.485,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 38.5,
+   "per_class": {
+    "ring": 69.6,
+    "trophozoite": 65.4,
+    "schizont": 13.7,
+    "gametocyte": 5.1
+   },
+   "precision": 0.805,
+   "recall": 0.437,
+   "split": "different camera (official test set)"
+  }
+ },
+ "rf_paired_s42_x1": {
+  "VAL": {
+   "mAP50": 22.2,
+   "per_class": {
+    "ring": 21.6,
+    "trophozoite": 41.5,
+    "schizont": 22.8,
+    "gametocyte": 2.8
+   },
+   "precision": 0.242,
+   "recall": 0.388,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 31.9,
+   "per_class": {
+    "ring": 62.4,
+    "trophozoite": 54.3,
+    "schizont": 8.6,
+    "gametocyte": 2.3
+   },
+   "precision": 0.297,
+   "recall": 0.464,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s1_x0.55": {
+  "VAL": {
+   "mAP50": 18.4,
+   "per_class": {
+    "ring": 7.8,
+    "trophozoite": 23.7,
+    "schizont": 27.1,
+    "gametocyte": 15.0
+   },
+   "precision": 0.189,
+   "recall": 0.467,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 31.8,
+   "per_class": {
+    "ring": 55.7,
+    "trophozoite": 52.2,
+    "schizont": 11.0,
+    "gametocyte": 8.4
+   },
+   "precision": 0.282,
+   "recall": 0.539,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s1_x0.65": {
+  "VAL": {
+   "mAP50": 18.0,
+   "per_class": {
+    "ring": 10.0,
+    "trophozoite": 29.7,
+    "schizont": 17.5,
+    "gametocyte": 15.0
+   },
+   "precision": 0.191,
+   "recall": 0.47,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 34.8,
+   "per_class": {
+    "ring": 63.8,
+    "trophozoite": 57.8,
+    "schizont": 8.7,
+    "gametocyte": 8.7
+   },
+   "precision": 0.372,
+   "recall": 0.495,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s1_x0.75": {
+  "VAL": {
+   "mAP50": 19.1,
+   "per_class": {
+    "ring": 19.1,
+    "trophozoite": 26.6,
+    "schizont": 19.1,
+    "gametocyte": 11.6
+   },
+   "precision": 0.217,
+   "recall": 0.35,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.6,
+   "per_class": {
+    "ring": 61.9,
+    "trophozoite": 55.2,
+    "schizont": 4.8,
+    "gametocyte": 8.6
+   },
+   "precision": 0.301,
+   "recall": 0.534,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s1_x1": {
+  "VAL": {
+   "mAP50": 4.7,
+   "per_class": {
+    "ring": 5.0,
+    "trophozoite": 5.9,
+    "schizont": 2.0,
+    "gametocyte": 6.0
+   },
+   "precision": 0.339,
+   "recall": 0.136,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 13.4,
+   "per_class": {
+    "ring": 36.4,
+    "trophozoite": 13.4,
+    "schizont": 2.2,
+    "gametocyte": 1.4
+   },
+   "precision": 0.135,
+   "recall": 0.35,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s2_x0.55": {
+  "VAL": {
+   "mAP50": 16.4,
+   "per_class": {
+    "ring": 8.7,
+    "trophozoite": 25.5,
+    "schizont": 14.5,
+    "gametocyte": 16.8
+   },
+   "precision": 0.186,
+   "recall": 0.457,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.7,
+   "per_class": {
+    "ring": 57.8,
+    "trophozoite": 54.7,
+    "schizont": 7.6,
+    "gametocyte": 10.6
+   },
+   "precision": 0.39,
+   "recall": 0.425,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s2_x0.65": {
+  "VAL": {
+   "mAP50": 20.2,
+   "per_class": {
+    "ring": 14.2,
+    "trophozoite": 27.6,
+    "schizont": 24.8,
+    "gametocyte": 14.3
+   },
+   "precision": 0.342,
+   "recall": 0.351,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 35.3,
+   "per_class": {
+    "ring": 63.0,
+    "trophozoite": 62.3,
+    "schizont": 4.7,
+    "gametocyte": 11.1
+   },
+   "precision": 0.355,
+   "recall": 0.513,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s2_x0.75": {
+  "VAL": {
+   "mAP50": 19.2,
+   "per_class": {
+    "ring": 14.8,
+    "trophozoite": 22.2,
+    "schizont": 14.8,
+    "gametocyte": 24.8
+   },
+   "precision": 0.159,
+   "recall": 0.618,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 31.0,
+   "per_class": {
+    "ring": 56.4,
+    "trophozoite": 58.3,
+    "schizont": 3.9,
+    "gametocyte": 5.3
+   },
+   "precision": 0.3,
+   "recall": 0.437,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s2_x1": {
+  "VAL": {
+   "mAP50": 6.4,
+   "per_class": {
+    "ring": 8.1,
+    "trophozoite": 5.8,
+    "schizont": 1.7,
+    "gametocyte": 10.2
+   },
+   "precision": 0.364,
+   "recall": 0.11,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 13.0,
+   "per_class": {
+    "ring": 29.2,
+    "trophozoite": 20.8,
+    "schizont": 0.6,
+    "gametocyte": 1.3
+   },
+   "precision": 0.146,
+   "recall": 0.279,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s3_x0.55": {
+  "VAL": {
+   "mAP50": 19.0,
+   "per_class": {
+    "ring": 9.5,
+    "trophozoite": 22.0,
+    "schizont": 30.6,
+    "gametocyte": 14.1
+   },
+   "precision": 0.184,
+   "recall": 0.462,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 31.9,
+   "per_class": {
+    "ring": 52.3,
+    "trophozoite": 61.5,
+    "schizont": 8.1,
+    "gametocyte": 5.7
+   },
+   "precision": 0.324,
+   "recall": 0.403,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s3_x0.65": {
+  "VAL": {
+   "mAP50": 17.4,
+   "per_class": {
+    "ring": 13.7,
+    "trophozoite": 25.5,
+    "schizont": 19.0,
+    "gametocyte": 11.4
+   },
+   "precision": 0.194,
+   "recall": 0.354,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 33.1,
+   "per_class": {
+    "ring": 57.1,
+    "trophozoite": 61.5,
+    "schizont": 2.8,
+    "gametocyte": 11.0
+   },
+   "precision": 0.302,
+   "recall": 0.482,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s3_x0.75": {
+  "VAL": {
+   "mAP50": 18.0,
+   "per_class": {
+    "ring": 20.4,
+    "trophozoite": 23.5,
+    "schizont": 18.7,
+    "gametocyte": 9.4
+   },
+   "precision": 0.172,
+   "recall": 0.437,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 33.2,
+   "per_class": {
+    "ring": 58.8,
+    "trophozoite": 60.5,
+    "schizont": 6.1,
+    "gametocyte": 7.4
+   },
+   "precision": 0.303,
+   "recall": 0.511,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s3_x1": {
+  "VAL": {
+   "mAP50": 5.3,
+   "per_class": {
+    "ring": 9.7,
+    "trophozoite": 6.8,
+    "schizont": 0.8,
+    "gametocyte": 4.0
+   },
+   "precision": 0.343,
+   "recall": 0.124,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 14.4,
+   "per_class": {
+    "ring": 36.7,
+    "trophozoite": 18.2,
+    "schizont": 0.2,
+    "gametocyte": 2.4
+   },
+   "precision": 0.432,
+   "recall": 0.224,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s4_x0.55": {
+  "VAL": {
+   "mAP50": 19.8,
+   "per_class": {
+    "ring": 14.4,
+    "trophozoite": 25.4,
+    "schizont": 20.1,
+    "gametocyte": 19.2
+   },
+   "precision": 0.174,
+   "recall": 0.705,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 34.0,
+   "per_class": {
+    "ring": 54.4,
+    "trophozoite": 51.4,
+    "schizont": 17.6,
+    "gametocyte": 12.7
+   },
+   "precision": 0.388,
+   "recall": 0.445,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s4_x0.65": {
+  "VAL": {
+   "mAP50": 24.7,
+   "per_class": {
+    "ring": 25.7,
+    "trophozoite": 28.0,
+    "schizont": 22.1,
+    "gametocyte": 23.0
+   },
+   "precision": 0.383,
+   "recall": 0.364,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 37.4,
+   "per_class": {
+    "ring": 59.3,
+    "trophozoite": 61.2,
+    "schizont": 11.4,
+    "gametocyte": 17.7
+   },
+   "precision": 0.375,
+   "recall": 0.588,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s4_x0.75": {
+  "VAL": {
+   "mAP50": 22.7,
+   "per_class": {
+    "ring": 32.8,
+    "trophozoite": 29.0,
+    "schizont": 15.1,
+    "gametocyte": 13.9
+   },
+   "precision": 0.173,
+   "recall": 0.638,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 35.9,
+   "per_class": {
+    "ring": 61.8,
+    "trophozoite": 57.9,
+    "schizont": 14.8,
+    "gametocyte": 9.2
+   },
+   "precision": 0.402,
+   "recall": 0.53,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_s4_x1": {
+  "VAL": {
+   "mAP50": 6.9,
+   "per_class": {
+    "ring": 11.4,
+    "trophozoite": 10.1,
+    "schizont": 2.0,
+    "gametocyte": 4.1
+   },
+   "precision": 0.356,
+   "recall": 0.255,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 14.1,
+   "per_class": {
+    "ring": 38.1,
+    "trophozoite": 15.4,
+    "schizont": 1.3,
+    "gametocyte": 1.6
+   },
+   "precision": 0.183,
+   "recall": 0.277,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s0_x0.55": {
+  "VAL": {
+   "mAP50": 17.6,
+   "per_class": {
+    "ring": 9.7,
+    "trophozoite": 25.7,
+    "schizont": 25.5,
+    "gametocyte": 9.5
+   },
+   "precision": 0.291,
+   "recall": 0.259,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 35.5,
+   "per_class": {
+    "ring": 59.9,
+    "trophozoite": 63.3,
+    "schizont": 6.5,
+    "gametocyte": 12.1
+   },
+   "precision": 0.313,
+   "recall": 0.543,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s0_x0.65": {
+  "VAL": {
+   "mAP50": 16.9,
+   "per_class": {
+    "ring": 13.3,
+    "trophozoite": 28.9,
+    "schizont": 12.0,
+    "gametocyte": 13.4
+   },
+   "precision": 0.179,
+   "recall": 0.43,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 33.2,
+   "per_class": {
+    "ring": 63.9,
+    "trophozoite": 58.4,
+    "schizont": 3.1,
+    "gametocyte": 7.4
+   },
+   "precision": 0.308,
+   "recall": 0.555,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s0_x0.75": {
+  "VAL": {
+   "mAP50": 17.8,
+   "per_class": {
+    "ring": 22.4,
+    "trophozoite": 30.4,
+    "schizont": 9.7,
+    "gametocyte": 8.7
+   },
+   "precision": 0.207,
+   "recall": 0.366,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 31.4,
+   "per_class": {
+    "ring": 65.5,
+    "trophozoite": 49.6,
+    "schizont": 3.9,
+    "gametocyte": 6.7
+   },
+   "precision": 0.356,
+   "recall": 0.412,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s0_x1": {
+  "VAL": {
+   "mAP50": 8.3,
+   "per_class": {
+    "ring": 19.7,
+    "trophozoite": 11.3,
+    "schizont": 0.2,
+    "gametocyte": 1.7
+   },
+   "precision": 0.394,
+   "recall": 0.151,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 14.3,
+   "per_class": {
+    "ring": 39.8,
+    "trophozoite": 15.8,
+    "schizont": 0.1,
+    "gametocyte": 1.5
+   },
+   "precision": 0.154,
+   "recall": 0.273,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s1_x0.55": {
+  "VAL": {
+   "mAP50": 16.4,
+   "per_class": {
+    "ring": 8.3,
+    "trophozoite": 24.7,
+    "schizont": 28.0,
+    "gametocyte": 4.8
+   },
+   "precision": 0.167,
+   "recall": 0.417,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 37.0,
+   "per_class": {
+    "ring": 61.0,
+    "trophozoite": 62.8,
+    "schizont": 16.6,
+    "gametocyte": 7.4
+   },
+   "precision": 0.456,
+   "recall": 0.391,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s1_x0.65": {
+  "VAL": {
+   "mAP50": 19.5,
+   "per_class": {
+    "ring": 17.3,
+    "trophozoite": 29.2,
+    "schizont": 22.0,
+    "gametocyte": 9.3
+   },
+   "precision": 0.218,
+   "recall": 0.388,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 40.3,
+   "per_class": {
+    "ring": 65.4,
+    "trophozoite": 64.2,
+    "schizont": 18.9,
+    "gametocyte": 12.8
+   },
+   "precision": 0.481,
+   "recall": 0.492,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s1_x0.75": {
+  "VAL": {
+   "mAP50": 24.5,
+   "per_class": {
+    "ring": 26.5,
+    "trophozoite": 30.8,
+    "schizont": 24.1,
+    "gametocyte": 16.6
+   },
+   "precision": 0.237,
+   "recall": 0.351,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 36.3,
+   "per_class": {
+    "ring": 59.4,
+    "trophozoite": 57.1,
+    "schizont": 16.0,
+    "gametocyte": 12.7
+   },
+   "precision": 0.35,
+   "recall": 0.528,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s1_x1": {
+  "VAL": {
+   "mAP50": 12.5,
+   "per_class": {
+    "ring": 16.5,
+    "trophozoite": 19.2,
+    "schizont": 6.5,
+    "gametocyte": 7.7
+   },
+   "precision": 0.129,
+   "recall": 0.358,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 14.7,
+   "per_class": {
+    "ring": 29.8,
+    "trophozoite": 19.3,
+    "schizont": 2.7,
+    "gametocyte": 6.9
+   },
+   "precision": 0.187,
+   "recall": 0.381,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s2_x0.55": {
+  "VAL": {
+   "mAP50": 19.8,
+   "per_class": {
+    "ring": 9.8,
+    "trophozoite": 24.3,
+    "schizont": 20.9,
+    "gametocyte": 24.2
+   },
+   "precision": 0.187,
+   "recall": 0.473,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.3,
+   "per_class": {
+    "ring": 62.4,
+    "trophozoite": 57.6,
+    "schizont": 3.2,
+    "gametocyte": 6.0
+   },
+   "precision": 0.343,
+   "recall": 0.416,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s2_x0.65": {
+  "VAL": {
+   "mAP50": 24.5,
+   "per_class": {
+    "ring": 21.5,
+    "trophozoite": 29.3,
+    "schizont": 18.4,
+    "gametocyte": 28.8
+   },
+   "precision": 0.216,
+   "recall": 0.363,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 32.0,
+   "per_class": {
+    "ring": 57.3,
+    "trophozoite": 61.5,
+    "schizont": 2.0,
+    "gametocyte": 7.4
+   },
+   "precision": 0.289,
+   "recall": 0.372,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s2_x0.75": {
+  "VAL": {
+   "mAP50": 22.6,
+   "per_class": {
+    "ring": 28.7,
+    "trophozoite": 28.0,
+    "schizont": 15.2,
+    "gametocyte": 18.7
+   },
+   "precision": 0.195,
+   "recall": 0.461,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 29.0,
+   "per_class": {
+    "ring": 53.4,
+    "trophozoite": 54.9,
+    "schizont": 1.2,
+    "gametocyte": 6.6
+   },
+   "precision": 0.261,
+   "recall": 0.448,
+   "split": "different camera (official test set)"
+  }
+ },
+ "v5m_xfer_s2_x1": {
+  "VAL": {
+   "mAP50": 10.6,
+   "per_class": {
+    "ring": 22.0,
+    "trophozoite": 17.0,
+    "schizont": 0.0,
+    "gametocyte": 3.4
+   },
+   "precision": 0.105,
+   "recall": 0.288,
+   "split": "same camera as training"
+  },
+  "LCM": {
+   "mAP50": 8.5,
+   "per_class": {
+    "ring": 19.0,
+    "trophozoite": 12.7,
+    "schizont": 0.0,
+    "gametocyte": 2.1
+   },
+   "precision": 0.125,
+   "recall": 0.196,
+   "split": "different camera (official test set)"
+  }
+ }
+}

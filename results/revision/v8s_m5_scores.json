@@ -1,0 +1,94 @@
+{
+ "v8s_default_LCM": {
+  "n": 5,
+  "mean": 36.68,
+  "sd": 0.95,
+  "values": [
+   37.7,
+   37.1,
+   37.2,
+   36.0,
+   35.4
+  ],
+  "ring": 24.1,
+  "trophozoite": 55.7,
+  "schizont": 0.0,
+  "gametocyte": 67.0,
+  "runs": [
+   "yolov8s_m5_default_640_s0",
+   "yolov8s_m5_default_640_s1",
+   "yolov8s_m5_default_640_s2",
+   "yolov8s_m5_default_640_s3",
+   "yolov8s_m5_default_640_s4"
+  ]
+ },
+ "v8s_default_HCM": {
+  "n": 5,
+  "mean": 69.58,
+  "sd": 1.65,
+  "values": [
+   70.8,
+   69.6,
+   71.6,
+   68.0,
+   67.9
+  ],
+  "ring": 89.2,
+  "trophozoite": 94.7,
+  "schizont": 5.9,
+  "gametocyte": 88.6,
+  "runs": [
+   "yolov8s_m5_default_640_s0",
+   "yolov8s_m5_default_640_s1",
+   "yolov8s_m5_default_640_s2",
+   "yolov8s_m5_default_640_s3",
+   "yolov8s_m5_default_640_s4"
+  ]
+ },
+ "v8s_v5aug_LCM": {
+  "n": 5,
+  "mean": 35.98,
+  "sd": 3.99,
+  "values": [
+   34.6,
+   35.0,
+   30.5,
+   39.8,
+   40.0
+  ],
+  "ring": 30.5,
+  "trophozoite": 56.9,
+  "schizont": 0.0,
+  "gametocyte": 56.6,
+  "runs": [
+   "yolov8s_m5_v5aug_640_s0",
+   "yolov8s_m5_v5aug_640_s1",
+   "yolov8s_m5_v5aug_640_s2",
+   "yolov8s_m5_v5aug_640_s3",
+   "yolov8s_m5_v5aug_640_s4"
+  ]
+ },
+ "v8s_v5aug_HCM": {
+  "n": 5,
+  "mean": 68.58,
+  "sd": 5.14,
+  "values": [
+   74.5,
+   71.9,
+   61.4,
+   65.8,
+   69.3
+  ],
+  "ring": 89.5,
+  "trophozoite": 93.8,
+  "schizont": 6.1,
+  "gametocyte": 84.9,
+  "runs": [
+   "yolov8s_m5_v5aug_640_s0",
+   "yolov8s_m5_v5aug_640_s1",
+   "yolov8s_m5_v5aug_640_s2",
+   "yolov8s_m5_v5aug_640_s3",
+   "yolov8s_m5_v5aug_640_s4"
+  ]
+ }
+}

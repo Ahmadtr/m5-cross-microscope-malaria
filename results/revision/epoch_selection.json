@@ -1,0 +1,137 @@
+{
+ "codamal_ep_s0_bs16": {
+  "n_epochs": 60,
+  "test_selected": [
+   46,
+   51.8
+  ],
+  "val_selected": [
+   44,
+   43.4
+  ],
+  "last": [
+   59,
+   46.8
+  ]
+ },
+ "codamal_ep_s1_bs16": {
+  "n_epochs": 60,
+  "test_selected": [
+   58,
+   46.8
+  ],
+  "val_selected": [
+   48,
+   44.2
+  ],
+  "last": [
+   59,
+   46.2
+  ]
+ },
+ "codamal_ep_s2_bs16": {
+  "n_epochs": 60,
+  "test_selected": [
+   54,
+   46.9
+  ],
+  "val_selected": [
+   59,
+   46.2
+  ],
+  "last": [
+   59,
+   46.2
+  ]
+ },
+ "codamal_ep_s3_bs16": {
+  "n_epochs": 60,
+  "test_selected": [
+   58,
+   49.8
+  ],
+  "val_selected": [
+   54,
+   46.7
+  ],
+  "last": [
+   59,
+   49.4
+  ]
+ },
+ "codamal_ep_s4_bs16": {
+  "n_epochs": 60,
+  "test_selected": [
+   50,
+   49.7
+  ],
+  "val_selected": [
+   53,
+   47.4
+  ],
+  "last": [
+   59,
+   48.7
+  ]
+ },
+ "base_ep_s1": {
+  "n_epochs": 60,
+  "test_selected": [
+   37,
+   53.4
+  ],
+  "val_selected": [
+   56,
+   48.8
+  ],
+  "last": [
+   59,
+   49.2
+  ]
+ },
+ "base_ep_s2": {
+  "n_epochs": 60,
+  "test_selected": [
+   56,
+   50.5
+  ],
+  "val_selected": [
+   47,
+   46.4
+  ],
+  "last": [
+   59,
+   49.1
+  ]
+ },
+ "base_ep_s3": {
+  "n_epochs": 60,
+  "test_selected": [
+   59,
+   48.4
+  ],
+  "val_selected": [
+   56,
+   43.8
+  ],
+  "last": [
+   59,
+   48.4
+  ]
+ },
+ "base_ep_s4": {
+  "n_epochs": 60,
+  "test_selected": [
+   56,
+   49.5
+  ],
+  "val_selected": [
+   52,
+   48.1
+  ],
+  "last": [
+   59,
+   47.9
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "unit": "slide",
+ "B": 2000,
+ "n_units": 19,
+ "n_images": 375,
+ "resamples_missing_stage": {
+  "ring": 0,
+  "trophozoite": 0,
+  "schizont": 77,
+  "gametocyte": 20
+ },
+ "methods": {
+  "RF-DETR+transfer": [
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s1",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s2",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s3",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s4",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\rf_small_1000x_v5augxfer_640_s42"
+  ],
+  "CodaMal": [
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\codamal_s0",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\codamal_s1",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\codamal_s2",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\codamal_s3",
+   "D:\\Ahmad Tarawneh\\M5_Malaria_DG\\results\\revision\\selpreds\\codamal_s4"
+  ]
+ },
+ "results": {
+  "mAP4": {
+   "RF-DETR+transfer": {
+    "value": 66.4,
+    "ci95": [
+     51.4,
+     81.0
+    ]
+   },
+   "CodaMal": {
+    "value": 45.6,
+    "ci95": [
+     31.2,
+     54.9
+    ]
+   },
+   "difference": {
+    "value": 20.8,
+    "ci95": [
+     15.8,
+     28.1
+    ],
+    "share_A_better": 1.0,
+    "valid_resamples": 2000
+   }
+  },
+  "mAP_ring_troph": {
+   "RF-DETR+transfer": {
+    "value": 79.7,
+    "ci95": [
+     74.0,
+     84.5
+    ]
+   },
+   "CodaMal": {
+    "value": 53.9,
+    "ci95": [
+     40.9,
+     65.6
+    ]
+   },
+   "difference": {
+    "value": 25.8,
+    "ci95": [
+     17.8,
+     34.9
+    ],
+    "share_A_better": 1.0,
+    "valid_resamples": 2000
+   }
+  },
+  "AP_ring": {
+   "RF-DETR+transfer": {
+    "value": 68.2,
+    "ci95": [
+     59.4,
+     75.6
+    ]
+   },
+   "CodaMal": {
+    "value": 42.7,
+    "ci95": [
+     30.0,
+     54.7
+    ]
+   },
+   "difference": {
+    "value": 25.5,
+    "ci95": [
+     20.4,
+     31.8
+    ],
+    "share_A_better": 1.0,
+    "valid_resamples": 2000
+   }
+  },
+  "AP_trophozoite": {
+   "RF-DETR+transfer": {
+    "value": 91.1,
+    "ci95": [
+     84.1,
+     95.9
+    ]
+   },
+   "CodaMal": {
+    "value": 65.0,
+    "ci95": [
+     42.9,
+     83.4
+    ]
+   },
+   "difference": {
+    "value": 26.1,
+    "ci95": [
+     12.0,
+     43.0
+    ],
+    "share_A_better": 1.0,
+    "valid_resamples": 2000
+   }
+  },
+  "AP_schizont": {
+   "RF-DETR+transfer": {
+    "value": 13.5,
+    "ci95": [
+     0.6,
+     49.8
+    ]
+   },
+   "CodaMal": {
+    "value": 5.5,
+    "ci95": [
+     0.0,
+     18.5
+    ]
+   },
+   "difference": {
+    "value": 8.0,
+    "ci95": [
+     -0.5,
+     37.0
+    ],
+    "share_A_better": 0.922,
+    "valid_resamples": 1923
+   }
+  },
+  "AP_gametocyte": {
+   "RF-DETR+transfer": {
+    "value": 92.6,
+    "ci95": [
+     48.7,
+     99.5
+    ]
+   },
+   "CodaMal": {
+    "value": 69.0,
+    "ci95": [
+     25.3,
+     78.3
+    ]
+   },
+   "difference": {
+    "value": 23.6,
+    "ci95": [
+     15.6,
+     30.6
+    ],
+    "share_A_better": 0.99,
+    "valid_resamples": 1980
+   }
+  }
+ }
+}

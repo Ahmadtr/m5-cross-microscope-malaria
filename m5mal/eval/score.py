@@ -19,8 +19,12 @@ from m5mal.paths import yolo_dataset
 PROTOCOLS = {
     "m5_1000x": {"HCM": ("HCM_1000x", "test", "expensive microscope, test"),
                  "LCM": ("LCM_1000x", "test", "low-cost microscope, test")},
+    "m5_1000x_hcmval": {"HCMVAL": ("HCM_1000x", "val", "expensive microscope, validation")},
     "m5_400x": {"HCM": ("HCM_400x", "test", "expensive microscope, test"),
                 "LCM": ("LCM_400x", "test", "low-cost microscope, test")},
+    "bbbc_r": {"VAL": ("BBBC_r", "val", "same acquisition, validation (10%)"),
+               "SAMTEST": ("BBBC_r", "samtest", "same acquisition, held-out test (10%)"),
+               "LCM": ("BBBC", "test", "separate acquisition (official test set)")},
     "bbbc": {"VAL": ("BBBC", "val", "same camera as training"),
              "LCM": ("BBBC", "test", "different camera (official test set)")},
 }

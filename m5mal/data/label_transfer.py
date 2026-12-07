@@ -109,6 +109,8 @@ def _agreement(xfer, official):
 def transfer_one(name, hcm_dir: Path, lcm_dir: Path, out_dir: Path):
     stem = Path(name).stem
     hi, li = cv2.imread(str(hcm_dir / "images" / "train" / name)), cv2.imread(str(lcm_dir / "images" / "train" / name))
+    if hi is None or li is None:  # one 400x LCM training file in the public release is empty (0 bytes)
+        return {"name": name, "inliers": 0, "ok": False, "unreadable": True}
     (hh, wh), (hl, wl) = hi.shape[:2], li.shape[:2]
     m, n_inl = register(hi, li)
     r = {"name": name, "inliers": n_inl, "ok": False}
