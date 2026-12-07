@@ -106,5 +106,62 @@
    "gametocyte": 12,
    "max_box_side_px": 296
   }
+ },
+ "median_box_side_px": {
+  "HCM_1000x/test": 207.0,
+  "LCM_1000x/test": 158.8,
+  "HCM_400x/test": 83.0,
+  "LCM_400x/test": 46.2
+ },
+ "label_transfer": {
+  "1000x": {
+   "images_with_transferred_labels": 808,
+   "transferred_boxes": 1877,
+   "official_train_images": 837,
+   "official_train_boxes": 2039,
+   "official_boxes_in_registered_images": 1981
+  },
+  "400x": {
+   "images_with_transferred_labels": 337,
+   "transferred_boxes": 642,
+   "official_train_images": 355,
+   "official_train_boxes": 779,
+   "official_boxes_in_registered_images": 735
+  }
+ },
+ "tile_overlap_px": {
+  "1.18": {
+   "horizontal": [
+    1091,
+    2549
+   ],
+   "vertical": [
+    752,
+    2072
+   ],
+   "image_sizes": 47
+  },
+  "1.39": {
+   "horizontal": [
+    689,
+    1611
+   ],
+   "vertical": [
+    474,
+    1308
+   ],
+   "image_sizes": 47
+  },
+  "1.6": {
+   "horizontal": [
+    393,
+    917
+   ],
+   "vertical": [
+    270,
+    746
+   ],
+   "image_sizes": 47
+  }
  }
 }

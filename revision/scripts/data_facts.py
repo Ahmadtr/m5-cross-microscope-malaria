@@ -1,7 +1,10 @@
 """Read-only data facts for the revision (CPU only):
 (1) where the boxes dropped during VOC conversion came from (same rules as m5mal.data.m5: clip to image, drop < 2 px);
 (2) largest parasite box side in the M5 1000x LCM test set (for the tile-overlap statement);
-(3) stage counts per split for M5 (1000x, 400x) and BBBC041 (new 80/10/10 split + official test).
+(3) stage counts per split for M5 (1000x, 400x) and BBBC041 (new 80/10/10 split + official test);
+(4) median box side (sqrt(w*h), pixels) on the M5 test sets per microscope and magnification (Section 3.1);
+(5) LCM training images with transferred labels and the official LCM training boxes inside them (Section 4.4);
+(6) 2x2 tile overlap per test-image size at the BBBC041 -> M5 enlargement factors (Section 3.4).
 Writes results/revision/data_facts.json."""
 import json, sys, collections, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -54,4 +57,41 @@ for ds, sp in (("HCM_1000x", "train"), ("HCM_1000x", "val"), ("HCM_1000x", "test
     n, c, mx = counts(ds, sp)
     out["stage_counts"][f"{ds}/{sp}"] = {"images": n, **c, "max_box_side_px": mx}
     print(f"{ds}/{sp}: {n} images  {c}  max box side {mx}px")
+def boxes(ds, split):
+    """{image stem: [(w, h) in pixels]} for a prepared YOLO split; unreadable images (one empty LCM 400x file) are skipped."""
+    from PIL import Image
+    res = {}
+    for f in sorted((D / "yolo" / ds / "labels" / split).glob("*.txt")):
+        imgs = list((D / "yolo" / ds / "images" / split).glob(f.stem + ".*"))
+        try:
+            W, H = Image.open(imgs[0]).size
+        except Exception:
+            continue
+        res[f.stem] = [(float(q[3]) * W, float(q[4]) * H) for q in (l.split() for l in f.read_text().splitlines()) if len(q) == 5]
+    return res
+
+
+import statistics
+out["median_box_side_px"] = {}
+for ds in ("HCM_1000x", "LCM_1000x", "HCM_400x", "LCM_400x"):
+    sides = [(bw * bh) ** 0.5 for v in boxes(ds, "test").values() for bw, bh in v]
+    out["median_box_side_px"][f"{ds}/test"] = round(statistics.median(sides), 1)
+print("median box side (sqrt(wh)) on the test sets:", out["median_box_side_px"])
+
+out["label_transfer"] = {}
+for mag in ("1000x", "400x"):
+    xf, off = boxes(f"LCM_{mag}_xfer", "train"), boxes(f"LCM_{mag}", "train")
+    out["label_transfer"][mag] = {
+        "images_with_transferred_labels": len(xf), "transferred_boxes": sum(map(len, xf.values())),
+        "official_train_images": len(off), "official_train_boxes": sum(map(len, off.values())),
+        "official_boxes_in_registered_images": sum(len(off[k]) for k in off if k in xf)}
+print("label transfer:", out["label_transfer"])
+
+from PIL import Image
+sizes = collections.Counter(Image.open(p).size for p in (D / "yolo" / "LCM_1000x" / "images" / "test").iterdir())
+out["tile_overlap_px"] = {}
+for s in (1.18, 1.39, 1.6):
+    ox = [2 * round(w / s) - w for w, h in sizes]; oy = [2 * round(h / s) - h for w, h in sizes]
+    out["tile_overlap_px"][str(s)] = {"horizontal": [min(ox), max(ox)], "vertical": [min(oy), max(oy)], "image_sizes": len(sizes)}
+print("tile overlap over all LCM 1000x test image sizes:", out["tile_overlap_px"])
 (R / "results" / "revision" / "data_facts.json").write_text(json.dumps(out, indent=1))
