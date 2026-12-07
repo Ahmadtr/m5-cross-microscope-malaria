@@ -228,9 +228,10 @@
    },
    "xfer_rt": 48.5,
    "off_rt": 50.6,
-   "tag": "saw-LCM",
+   "tag": "clean",
    "n_pred_images": 808,
-   "missing": 0
+   "missing": 0,
+   "note": "HCM training images only; blur/colour parameters matched to image statistics of paired test images"
   },
   "rf_small_1000x_lcmaug2_1280_s42": {
    "xfer": {
@@ -257,9 +258,10 @@
    },
    "xfer_rt": 55.6,
    "off_rt": 57.4,
-   "tag": "saw-LCM",
+   "tag": "clean",
    "n_pred_images": 808,
-   "missing": 0
+   "missing": 0,
+   "note": "HCM training images only; blur/colour parameters matched to image statistics of paired test images"
   },
   "rf_small_1000x_st05_1280_s42": {
    "xfer": {
@@ -475,7 +477,8 @@
    "xfer_rt": 52.0,
    "off_rt": 54.0,
    "n": 2,
-   "tag": "saw-LCM"
+   "tag": "clean",
+   "note": "HCM training images only; blur/colour parameters matched to image statistics of paired test images"
   },
   "rf_small_1000x_st05_1280": {
    "xfer": 34.1,

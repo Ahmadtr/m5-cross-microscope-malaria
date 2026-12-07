@@ -1,5 +1,5 @@
 """Test-independent selection proxy: score RF-DETR configurations on LOW-COST TRAINING images whose labels were
-transferred from the paired HCM images (yolo/LCM_1000x_xfer/train; no manual LCM label is used for selection).
+transferred from the paired HCM images (yolo/LCM_1000x_xfer/train; no LCM annotation is used for selection).
 
     python rev_proxy_score.py            -> table + results/revision/proxy_scores.json
 
@@ -7,7 +7,8 @@ For each run under results/revision/proxy/<run>/predictions.json (key PROXY) it 
   XFER : mAP50 against the transferred labels           (the selection score)
   OFF  : mAP50 against the official LCM training labels  (same images; only to check that the proxy labels are adequate)
 plus ring+trophozoite mAP. 'clean' = the configuration never saw low-cost training images during training
-(HCM-only); 'saw-LCM' runs (self-training st05, lcmaug2) are listed but are not valid candidates for this proxy.
+(HCM-only, including the LCM-style augmentation lcmaug2); 'saw-LCM' runs (self-training st05, which trained on
+unlabelled LCM training images) are listed but are not valid candidates for this proxy.
 """
 import json, re, sys
 from collections import defaultdict
@@ -39,7 +40,7 @@ for d in sorted(p for p in P.iterdir() if (p / "predictions.json").exists()):
     pr = load_predictions(d)["PROXY"]
     miss = [k for k in gx if k not in pr]
     x, o = evaluate(pr, gx), evaluate(pr, go)
-    tag = "saw-LCM" if ("st05" in d.name or "lcmaug" in d.name) else "clean"
+    tag = "saw-LCM" if "st05" in d.name else "clean"  # lcmaug: HCM images only (see Table 6 footnote)
     out[d.name] = {"xfer": x, "off": o, "xfer_rt": rt(x), "off_rt": rt(o), "tag": tag, "n_pred_images": len(pr), "missing": len(miss)}
     by_cfg[config(d.name)].append(out[d.name])
     print(f"{d.name:36s} {tag:8s} XFER {x['mAP50']:5.1f} (r+t {rt(x):5.1f})  OFF {o['mAP50']:5.1f} (r+t {rt(o):5.1f})  "

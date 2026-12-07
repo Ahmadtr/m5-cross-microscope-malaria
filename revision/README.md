@@ -35,7 +35,7 @@ test), `m5_400x`, `m5_1000x_hcmval` (`HCMVAL`), `bbbc` (old split: `VAL`, `LCM` 
 | Section 5.3 operating point; Clinical relevance (image-level sensitivity, counts); extra boxes on the same cell | `scripts/operating_point.py` &rarr; `results/revision/operating_point.json`; thresholds fixed on source validation data (BBBC041 validation split; M5 HCM validation, dumps by `rev_dump4.bat`) |
 | Visibility review | `scripts/m5_vis_crops.py`, `scripts/m5_vis_xlsx.py`; answers and key in `results/revision/vis_review/` |
 | YOLOv8s on M5 (Section 5.6) | `scripts/m5_v8s_rev.py`, `scripts/score_v8s_m5.py` &rarr; `results/revision/v8s_m5_scores.json` |
-| Data facts (70 dropped boxes, box sizes, tile overlaps) | `scripts/data_facts.py`, `scripts/tile_check.py` |
+| Data facts (70 dropped boxes, box sizes, tile overlaps) | `scripts/data_facts.py`, `scripts/tile_check.py` (writes `tile_check.json`), `scripts/tile_geo.py` (overlap per image size), `scripts/verify_facts.py` (median box sides, registered-pair box counts) |
 | Software versions | `scripts/env_versions.py` |
 
 ## Example: one primary comparison

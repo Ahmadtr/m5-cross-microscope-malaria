@@ -11,17 +11,20 @@ BLUE, ORANGE, GREY, INK, INK2 = "#257de0", "#f47230", "#b5b5b5", "#1f1f1f", "#6b
 plt.rcParams.update({"font.size": 8, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2, "ytick.color": INK2,
                      "axes.spines.top": False, "axes.spines.right": False, "font.family": "DejaVu Sans"})
 fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.7), sharey=True, constrained_layout=True)
+MV, MT = {}, {}
 panels = [("CodaMal (batch 16)", [f"codamal_ep_s{s}_bs16" for s in range(5)]), ("YOLOv5m, CodaMal recipe", [f"base_ep_s{s}" for s in (1, 2, 3, 4)])]
 for ax, (title, runs) in zip(axes, panels):
     for r in runs:
         rows = list(csv.DictReader(open(f"{D}/per_epoch/{r}.csv")))
         ep = [int(x["epoch"]) for x in rows]; te = [100 * float(x["test_mAP50"]) for x in rows]
         ax.plot(ep, te, color=GREY, lw=1.0, zorder=1)
-        (ev, vv), (et, vt) = sel[r]["val_selected"], sel[r]["test_selected"]
+        (ev, _), (et, _) = sel[r]["val_selected"], sel[r]["test_selected"]
+        by_ep = dict(zip(ep, te)); vv, vt = by_ep[ev], by_ep[et]  # unrounded values from the per-epoch log
+        MV.setdefault(title, []).append(vv); MT.setdefault(title, []).append(vt)
         ax.plot([ev, et], [vv, vt], color=INK2, lw=0.8, ls=":", zorder=2)
         ax.scatter([ev], [vv], s=34, color=BLUE, edgecolor="white", linewidth=1.2, zorder=4)
         ax.scatter([et], [vt], s=46, marker="^", color=ORANGE, edgecolor="white", linewidth=1.2, zorder=4)
-    mv = st.mean(sel[r]["val_selected"][1] for r in runs); mt = st.mean(sel[r]["test_selected"][1] for r in runs)
+    mv = st.mean(MV[title]); mt = st.mean(MT[title])
     ax.set_title(f"{title}: {len(runs)} seeds\nmean {mv:.1f} (HCM val) vs {mt:.1f} (LCM test), +{mt - mv:.1f}", fontsize=8, color=INK, loc="left")
     ax.set_xlim(20, 60); ax.set_ylim(30, 56); ax.set_xlabel("Epoch")
     ax.grid(axis="y", color="#e6e6e6", lw=0.6); ax.set_axisbelow(True)
